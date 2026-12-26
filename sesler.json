@@ -1,0 +1,4853 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "page": 0,
+      "cuz": 1,
+      "file": "sayfa_0.mp3",
+      "bytes": 273932,
+      "durationMs": 34210,
+      "sha256": "636f6a3cdcb534241a3bf7a5fade8cb74ea09ac5bb891d576747de93e16769da"
+    },
+    {
+      "page": 1,
+      "cuz": 1,
+      "file": "sayfa_1.mp3",
+      "bytes": 342476,
+      "durationMs": 42750,
+      "sha256": "71b1bb1ff7f8ba303874e9fabee60080f76b123bb82c84380cc8f2b55ee8b79a"
+    },
+    {
+      "page": 2,
+      "cuz": 1,
+      "file": "sayfa_2.mp3",
+      "bytes": 635084,
+      "durationMs": 79340,
+      "sha256": "5c80e55dc64e052ceabd135ad715a4685e1205992dfcc4f9d9ec9a756759492d"
+    },
+    {
+      "page": 3,
+      "cuz": 1,
+      "file": "sayfa_3.mp3",
+      "bytes": 636812,
+      "durationMs": 79570,
+      "sha256": "3f963722b80199f127149c92bc7860afe96566b919bc741a2d34d111fe406501"
+    },
+    {
+      "page": 4,
+      "cuz": 1,
+      "file": "sayfa_4.mp3",
+      "bytes": 516428,
+      "durationMs": 64500,
+      "sha256": "a291e6f36a7ced6baf3d398efcdc2dc40ed8ff2d9a1077435773ef8f5ccf9653"
+    },
+    {
+      "page": 5,
+      "cuz": 1,
+      "file": "sayfa_5.mp3",
+      "bytes": 618668,
+      "durationMs": 77310,
+      "sha256": "a5847e093bb8267337c46bd21dfbfad58b58f99679bec359eff86570476fffc5"
+    },
+    {
+      "page": 6,
+      "cuz": 1,
+      "file": "sayfa_6.mp3",
+      "bytes": 580652,
+      "durationMs": 72550,
+      "sha256": "747992a5df42c1a91d663df8f62b74c1e879e59acf23500623a0864e28a2fbeb"
+    },
+    {
+      "page": 7,
+      "cuz": 1,
+      "file": "sayfa_7.mp3",
+      "bytes": 584684,
+      "durationMs": 73030,
+      "sha256": "289c7ebd6c3b284ad39ff1d80264ad1d9847a2178ba7c64264df7fbc49ac5358"
+    },
+    {
+      "page": 8,
+      "cuz": 1,
+      "file": "sayfa_8.mp3",
+      "bytes": 616364,
+      "durationMs": 77020,
+      "sha256": "12f0eed78b6728b7d12ce8fdded18c5fc149a8812683baa7a16ba27c89a469b7"
+    },
+    {
+      "page": 9,
+      "cuz": 1,
+      "file": "sayfa_9.mp3",
+      "bytes": 629324,
+      "durationMs": 78620,
+      "sha256": "37972242d9192b758b51d283a14ae2f96ca865bfeb3535c55e1165a6da315a48"
+    },
+    {
+      "page": 10,
+      "cuz": 1,
+      "file": "sayfa_10.mp3",
+      "bytes": 696716,
+      "durationMs": 87020,
+      "sha256": "0587e3365ca9e8323f9eb750bed23a20e5e8fbdd0db3f7f79b6f4b2643aa18c4"
+    },
+    {
+      "page": 11,
+      "cuz": 1,
+      "file": "sayfa_11.mp3",
+      "bytes": 589292,
+      "durationMs": 73640,
+      "sha256": "0552ef4de0cfc50c28348b4fd3e6efff8062264977a4daf5085681e13a8803d9"
+    },
+    {
+      "page": 12,
+      "cuz": 1,
+      "file": "sayfa_12.mp3",
+      "bytes": 570860,
+      "durationMs": 71310,
+      "sha256": "e637d727e471ee2208c2a923298763bab198b54a757c3252ad862bb52409089b"
+    },
+    {
+      "page": 13,
+      "cuz": 1,
+      "file": "sayfa_13.mp3",
+      "bytes": 605420,
+      "durationMs": 75650,
+      "sha256": "efa5338c8ea65c08a651ef7012fc10fcfceecd0d8e8756ab4c510d4de03b40f5"
+    },
+    {
+      "page": 14,
+      "cuz": 1,
+      "file": "sayfa_14.mp3",
+      "bytes": 578060,
+      "durationMs": 72210,
+      "sha256": "591ac6af37d4ea1cf1b4633c9ebc93893bfb13ca5b8727f1fa333ac3cff565a4"
+    },
+    {
+      "page": 15,
+      "cuz": 1,
+      "file": "sayfa_15.mp3",
+      "bytes": 526508,
+      "durationMs": 65750,
+      "sha256": "d7b40e01aa2e7888969f71e580073e90bc2d8fc3cb18dc134ad72a03b3b32988"
+    },
+    {
+      "page": 16,
+      "cuz": 1,
+      "file": "sayfa_16.mp3",
+      "bytes": 553580,
+      "durationMs": 69160,
+      "sha256": "047dc10133a0693c2e90dddb5546e1ddb11a3c017e5b5153a14130c1133c0272"
+    },
+    {
+      "page": 17,
+      "cuz": 1,
+      "file": "sayfa_17.mp3",
+      "bytes": 504908,
+      "durationMs": 63070,
+      "sha256": "66056cb04dc3d5b14c814b77e13991f0e0005fdca699cb2699e2eed224cd3b3b"
+    },
+    {
+      "page": 18,
+      "cuz": 1,
+      "file": "sayfa_18.mp3",
+      "bytes": 619244,
+      "durationMs": 77390,
+      "sha256": "795359e2072cb5cb3640edc5856f20cae73e403e292052f53c77b6984169cf7b"
+    },
+    {
+      "page": 19,
+      "cuz": 1,
+      "file": "sayfa_19.mp3",
+      "bytes": 616364,
+      "durationMs": 77000,
+      "sha256": "8f01f2c539d7b67f4b347cf33cadc83f05fbfc536153385b9d409681165d7888"
+    },
+    {
+      "page": 20,
+      "cuz": 1,
+      "file": "sayfa_20.mp3",
+      "bytes": 560204,
+      "durationMs": 69926,
+      "sha256": "12620c012336d5c43ee139fbd38d59cdb1cd1d5342f6e91bdf0b82c188f8e326"
+    },
+    {
+      "page": 21,
+      "cuz": 2,
+      "file": "sayfa_21.mp3",
+      "bytes": 795212,
+      "durationMs": 99375,
+      "sha256": "258673d30a24e6150fbe25e5f5ed9ae6aaed54e04faed45db6b19bdb5d733811"
+    },
+    {
+      "page": 22,
+      "cuz": 2,
+      "file": "sayfa_22.mp3",
+      "bytes": 659564,
+      "durationMs": 82405,
+      "sha256": "0c35e41443c63f1afb2132c50e6a917d954d3f3ec0df9e2e834dbdcb6bf3ff57"
+    },
+    {
+      "page": 23,
+      "cuz": 2,
+      "file": "sayfa_23.mp3",
+      "bytes": 807308,
+      "durationMs": 100855,
+      "sha256": "d66733f35d99418dda534aebd3894a316c249a0dbd82b8db7e972c041d479bb6"
+    },
+    {
+      "page": 24,
+      "cuz": 2,
+      "file": "sayfa_24.mp3",
+      "bytes": 836684,
+      "durationMs": 104550,
+      "sha256": "989e7f174203565e83bc22eb5318f05feefcfc708affbcbbb11e32c9c7f1c57c"
+    },
+    {
+      "page": 25,
+      "cuz": 2,
+      "file": "sayfa_25.mp3",
+      "bytes": 689804,
+      "durationMs": 86165,
+      "sha256": "653e6fbc2c7d9ad0c96dee8f79560e56e6a1d61e220e499ac7a38489f2a9b0f3"
+    },
+    {
+      "page": 26,
+      "cuz": 2,
+      "file": "sayfa_26.mp3",
+      "bytes": 702188,
+      "durationMs": 87750,
+      "sha256": "800805081d00bd045d6fb4c4add70a5985a2115e6f587b870e1b45c8d26d5019"
+    },
+    {
+      "page": 27,
+      "cuz": 2,
+      "file": "sayfa_27.mp3",
+      "bytes": 694988,
+      "durationMs": 86825,
+      "sha256": "5d1a0343a5244bc5bde83840e22d13bc3d13bd61ebda3a1748a392d8a7efdf88"
+    },
+    {
+      "page": 28,
+      "cuz": 2,
+      "file": "sayfa_28.mp3",
+      "bytes": 642572,
+      "durationMs": 80285,
+      "sha256": "d189e809cf2d1440e48289a512b0c0d77d10331bc42105ded1ac2cf113e6b2a9"
+    },
+    {
+      "page": 29,
+      "cuz": 2,
+      "file": "sayfa_29.mp3",
+      "bytes": 811340,
+      "durationMs": 101370,
+      "sha256": "867a65690acf0c034cfb88a1bffe897dad4f4aff34f3d9bec3c5c4852e2aade2"
+    },
+    {
+      "page": 30,
+      "cuz": 2,
+      "file": "sayfa_30.mp3",
+      "bytes": 636812,
+      "durationMs": 79565,
+      "sha256": "6fb6ecc72b23b21014b9b8751e6952a0fad895f484d7e7a6e3925a9350b8c821"
+    },
+    {
+      "page": 31,
+      "cuz": 2,
+      "file": "sayfa_31.mp3",
+      "bytes": 590156,
+      "durationMs": 73745,
+      "sha256": "05f910e11807f00a4c0aa01b3ecc9d45d016d43276f5057cae9f96094c289b53"
+    },
+    {
+      "page": 32,
+      "cuz": 2,
+      "file": "sayfa_32.mp3",
+      "bytes": 650348,
+      "durationMs": 81235,
+      "sha256": "096fc70898017257f2ca69542fcaa184bca7946f903592f0e822a0a3bcfabf47"
+    },
+    {
+      "page": 33,
+      "cuz": 2,
+      "file": "sayfa_33.mp3",
+      "bytes": 546668,
+      "durationMs": 68285,
+      "sha256": "cb7c137ac1b2150e5b9bb8a32e5f3bda8108b6539f300845a5af918f00c89ad1"
+    },
+    {
+      "page": 34,
+      "cuz": 2,
+      "file": "sayfa_34.mp3",
+      "bytes": 596780,
+      "durationMs": 74575,
+      "sha256": "62e5c1b36092a505463bfa1cc733664fd53bc8c0277dfaa47021108b39731de5"
+    },
+    {
+      "page": 35,
+      "cuz": 2,
+      "file": "sayfa_35.mp3",
+      "bytes": 681452,
+      "durationMs": 85145,
+      "sha256": "319882e610ad7d6a572abfb6aa75a3fa4b3b349c55835a6b6aa8c7e4d8207c46"
+    },
+    {
+      "page": 36,
+      "cuz": 2,
+      "file": "sayfa_36.mp3",
+      "bytes": 625004,
+      "durationMs": 78080,
+      "sha256": "b8dca7628207459038a33c0975b66fd152592fead49f12a2f24f7d6f24136ed4"
+    },
+    {
+      "page": 37,
+      "cuz": 2,
+      "file": "sayfa_37.mp3",
+      "bytes": 612620,
+      "durationMs": 76515,
+      "sha256": "83c81dc6054113e7eedda6279e50ada6b4f088c0ab6be8ebfc9e89d4673afaa3"
+    },
+    {
+      "page": 38,
+      "cuz": 2,
+      "file": "sayfa_38.mp3",
+      "bytes": 499724,
+      "durationMs": 62445,
+      "sha256": "914b04ae05024cb09ac44e345052b3d5da5df43258e42e1ca0a7755392c5cfbe"
+    },
+    {
+      "page": 39,
+      "cuz": 2,
+      "file": "sayfa_39.mp3",
+      "bytes": 494828,
+      "durationMs": 61815,
+      "sha256": "263c5577a682acf41838bcd79a53c368282d8b3e1c06d771bbef19edb7478c1e"
+    },
+    {
+      "page": 40,
+      "cuz": 2,
+      "file": "sayfa_40.mp3",
+      "bytes": 481292,
+      "durationMs": 60037,
+      "sha256": "fedcabe2840794d3d8d901e83b59ca16d42a0843c5ae0bdd8a71e2cf7a0e77fb"
+    },
+    {
+      "page": 41,
+      "cuz": 3,
+      "file": "sayfa_41.mp3",
+      "bytes": 609164,
+      "durationMs": 76120,
+      "sha256": "e2478cd30d598255a380881b3fc894dfe1d77ce5d6b6563a50b15869a7eeac7e"
+    },
+    {
+      "page": 42,
+      "cuz": 3,
+      "file": "sayfa_42.mp3",
+      "bytes": 502028,
+      "durationMs": 62710,
+      "sha256": "b8102a18b39b5b10782a6821f643f094494b3b7338dc301dc03dfa228e77e9de"
+    },
+    {
+      "page": 43,
+      "cuz": 3,
+      "file": "sayfa_43.mp3",
+      "bytes": 542924,
+      "durationMs": 67805,
+      "sha256": "6e6873ac64709c0b59d1d3c5186c960218059c8c819a0c78741fb96ff86ce506"
+    },
+    {
+      "page": 44,
+      "cuz": 3,
+      "file": "sayfa_44.mp3",
+      "bytes": 563948,
+      "durationMs": 70440,
+      "sha256": "f120392957f8d7564d10e9eacddde25d4792c4d3674541eebfc1da2ca7ee64a1"
+    },
+    {
+      "page": 45,
+      "cuz": 3,
+      "file": "sayfa_45.mp3",
+      "bytes": 512108,
+      "durationMs": 63985,
+      "sha256": "e515563497ab619e3f6b575b473113958a1d757c9edc409d34f03850784026a0"
+    },
+    {
+      "page": 46,
+      "cuz": 3,
+      "file": "sayfa_46.mp3",
+      "bytes": 517292,
+      "durationMs": 64620,
+      "sha256": "ebf7df862d4fff499ec8ed89fbf0d77d706fa7c4c70e3bd959f2a7155c183f14"
+    },
+    {
+      "page": 47,
+      "cuz": 3,
+      "file": "sayfa_47.mp3",
+      "bytes": 557324,
+      "durationMs": 69645,
+      "sha256": "606d53e27fa0468b857ba229437ebbfb937b1d3e29997c2ab685705eb0d17388"
+    },
+    {
+      "page": 48,
+      "cuz": 3,
+      "file": "sayfa_48.mp3",
+      "bytes": 604844,
+      "durationMs": 75550,
+      "sha256": "b89651f77dc9158f5ddb445eb26d415da8570d02b8209ede2bfbc4932ad03ebb"
+    },
+    {
+      "page": 49,
+      "cuz": 3,
+      "file": "sayfa_49.mp3",
+      "bytes": 584396,
+      "durationMs": 72995,
+      "sha256": "ecf255fadbe80a80df015676f633927d94a26a6e87de5915c41bc640898c218a"
+    },
+    {
+      "page": 50,
+      "cuz": 3,
+      "file": "sayfa_50.mp3",
+      "bytes": 532844,
+      "durationMs": 66565,
+      "sha256": "17c38252ca193513e55501bd5d0c789fbb8dd9e002be658244bf279c0518704d"
+    },
+    {
+      "page": 51,
+      "cuz": 3,
+      "file": "sayfa_51.mp3",
+      "bytes": 504332,
+      "durationMs": 63025,
+      "sha256": "1fb429f65ea6bdf34620c64aa80892b15e0e2368b8145e6789567f386b0460f8"
+    },
+    {
+      "page": 52,
+      "cuz": 3,
+      "file": "sayfa_52.mp3",
+      "bytes": 588428,
+      "durationMs": 73495,
+      "sha256": "c970c04fe4be5a002e5e0ce999c2bda0214dc31800c8270a6fd878190d8f1917"
+    },
+    {
+      "page": 53,
+      "cuz": 3,
+      "file": "sayfa_53.mp3",
+      "bytes": 610892,
+      "durationMs": 76325,
+      "sha256": "e13e21551ae0c37d61299659db0398a2ef644aedbd32a61004ea2dc7f0c3e5b7"
+    },
+    {
+      "page": 54,
+      "cuz": 3,
+      "file": "sayfa_54.mp3",
+      "bytes": 550412,
+      "durationMs": 68745,
+      "sha256": "eb9b342508df8cebf702539c119f678eb6296ac0379aa4e8d75b0fdfbedf5878"
+    },
+    {
+      "page": 55,
+      "cuz": 3,
+      "file": "sayfa_55.mp3",
+      "bytes": 530252,
+      "durationMs": 66260,
+      "sha256": "bfcacce48d54f0fcecef8c1b86b58ac7cb15bb088cf6dacb87eb9e81f407da9d"
+    },
+    {
+      "page": 56,
+      "cuz": 3,
+      "file": "sayfa_56.mp3",
+      "bytes": 532268,
+      "durationMs": 66500,
+      "sha256": "23a6eeb654542f558fdc2da24df46a68289ae883166157c00cfbb9fad017a4ac"
+    },
+    {
+      "page": 57,
+      "cuz": 3,
+      "file": "sayfa_57.mp3",
+      "bytes": 570860,
+      "durationMs": 71300,
+      "sha256": "3346e47bed9f4edb0d8411c661a3a0ef63c66280f7c45f6d26ef05c79bfc74ac"
+    },
+    {
+      "page": 58,
+      "cuz": 3,
+      "file": "sayfa_58.mp3",
+      "bytes": 547820,
+      "durationMs": 68445,
+      "sha256": "dd5fee24e484a28f3f697b521e2540e7cfdf5280d421f63c7e2b6969168db1bd"
+    },
+    {
+      "page": 59,
+      "cuz": 3,
+      "file": "sayfa_59.mp3",
+      "bytes": 530540,
+      "durationMs": 66250,
+      "sha256": "081aab7befec3554db6e3b9e1f9f85ee3e04c55e98a1bf65e0672d0203338f20"
+    },
+    {
+      "page": 60,
+      "cuz": 3,
+      "file": "sayfa_60.mp3",
+      "bytes": 530540,
+      "durationMs": 66253,
+      "sha256": "3096ae8547e419f01cfdcf3394dcaabddfd4eaaaecc0278f81a1d3954fd6b6c3"
+    },
+    {
+      "page": 61,
+      "cuz": 4,
+      "file": "sayfa_61.mp3",
+      "bytes": 586988,
+      "durationMs": 73345,
+      "sha256": "5b782c27beb924a2a8c5729e1bd1e20ece1a2063f435ec3c70e769f60e2c07fe"
+    },
+    {
+      "page": 62,
+      "cuz": 4,
+      "file": "sayfa_62.mp3",
+      "bytes": 588716,
+      "durationMs": 73540,
+      "sha256": "df97052fa2857d13ec6fdacc2c270fbe8ae2f809f1c5182cd59594b6f12b437a"
+    },
+    {
+      "page": 63,
+      "cuz": 4,
+      "file": "sayfa_63.mp3",
+      "bytes": 546956,
+      "durationMs": 68335,
+      "sha256": "e0a4a8096b1527e678276dceafff992b699e416a550073e30a12f6d9f62aced2"
+    },
+    {
+      "page": 64,
+      "cuz": 4,
+      "file": "sayfa_64.mp3",
+      "bytes": 608588,
+      "durationMs": 76030,
+      "sha256": "eb718c9e11225a6858caca536178716fedfdee728c987ff2998eb83168c01a50"
+    },
+    {
+      "page": 65,
+      "cuz": 4,
+      "file": "sayfa_65.mp3",
+      "bytes": 578924,
+      "durationMs": 72320,
+      "sha256": "af095b79bfe1ce539c66e45db876800e03a3139f8a773eac79dcebe77249cd79"
+    },
+    {
+      "page": 66,
+      "cuz": 4,
+      "file": "sayfa_66.mp3",
+      "bytes": 504908,
+      "durationMs": 63075,
+      "sha256": "76a0e8e47e84d0f5f28c3ac83f917e87e93374b4665650feba9bd013ebb630a6"
+    },
+    {
+      "page": 67,
+      "cuz": 4,
+      "file": "sayfa_67.mp3",
+      "bytes": 571148,
+      "durationMs": 71355,
+      "sha256": "aacf7eebcc8646fca28fbfc011a3701d409ec61172edd1671fb164912a82d50b"
+    },
+    {
+      "page": 68,
+      "cuz": 4,
+      "file": "sayfa_68.mp3",
+      "bytes": 447308,
+      "durationMs": 55855,
+      "sha256": "63fa01ffb5020e4a98168f182cc5e1ff288a24a2de1ccffc194996017d5f1399"
+    },
+    {
+      "page": 69,
+      "cuz": 4,
+      "file": "sayfa_69.mp3",
+      "bytes": 571436,
+      "durationMs": 71385,
+      "sha256": "20803bec23961b606693207fa31641b677bbf7bd69a2f86b7501b6c3cc70c570"
+    },
+    {
+      "page": 70,
+      "cuz": 4,
+      "file": "sayfa_70.mp3",
+      "bytes": 581228,
+      "durationMs": 72630,
+      "sha256": "a4c018e3b4f50a46609c37c264aefd5a8d897201de0f76588f038e08e4c69a84"
+    },
+    {
+      "page": 71,
+      "cuz": 4,
+      "file": "sayfa_71.mp3",
+      "bytes": 552140,
+      "durationMs": 68960,
+      "sha256": "a9329a44c531a7141ff22626ab4efccf62f76e2049ae53e8dfc77e8468340670"
+    },
+    {
+      "page": 72,
+      "cuz": 4,
+      "file": "sayfa_72.mp3",
+      "bytes": 628172,
+      "durationMs": 78485,
+      "sha256": "5f55e3e5ba5ab91bc5f2375ba2861aa1b263549dff4abe5285810b688a669bd2"
+    },
+    {
+      "page": 73,
+      "cuz": 4,
+      "file": "sayfa_73.mp3",
+      "bytes": 526508,
+      "durationMs": 65775,
+      "sha256": "94f73649554fcfc4f18d68ddf8562f0c19a2ef2589dbdde813b4c6235e3a26f0"
+    },
+    {
+      "page": 74,
+      "cuz": 4,
+      "file": "sayfa_74.mp3",
+      "bytes": 582668,
+      "durationMs": 72795,
+      "sha256": "fed9a2281a939d214b3f2b458b8bd975be4c953d3593ee31c4ea7af5f8ab761a"
+    },
+    {
+      "page": 75,
+      "cuz": 4,
+      "file": "sayfa_75.mp3",
+      "bytes": 476972,
+      "durationMs": 59590,
+      "sha256": "88f51328504e12dbe8bd49f86020bf12a9b5d5765ca94b7e29dc0486944d97b7"
+    },
+    {
+      "page": 76,
+      "cuz": 4,
+      "file": "sayfa_76.mp3",
+      "bytes": 686924,
+      "durationMs": 85815,
+      "sha256": "746bd2946e15477171bb3944778d953745f5228119fd275288083eda2fe3813d"
+    },
+    {
+      "page": 77,
+      "cuz": 4,
+      "file": "sayfa_77.mp3",
+      "bytes": 608012,
+      "durationMs": 75965,
+      "sha256": "dd7971112d1e0a13f06d9ea9465d993576bb3987dad33b67c761edc79d7c9c58"
+    },
+    {
+      "page": 78,
+      "cuz": 4,
+      "file": "sayfa_78.mp3",
+      "bytes": 479276,
+      "durationMs": 59855,
+      "sha256": "85b1d71974949589c0b387bf9255bd9a2fcd57eae52c01f61f80a7209b981de6"
+    },
+    {
+      "page": 79,
+      "cuz": 4,
+      "file": "sayfa_79.mp3",
+      "bytes": 530252,
+      "durationMs": 66260,
+      "sha256": "58485602a366427ff44f28e99ec0546ab151602aa01c962113535529c8a2041c"
+    },
+    {
+      "page": 80,
+      "cuz": 4,
+      "file": "sayfa_80.mp3",
+      "bytes": 590156,
+      "durationMs": 73666,
+      "sha256": "979edd5f08a0d2d94b8487a0d165969c0549dca3d0a67786a8914f2830234979"
+    },
+    {
+      "page": 81,
+      "cuz": 5,
+      "file": "sayfa_81.mp3",
+      "bytes": 527948,
+      "durationMs": 65960,
+      "sha256": "12b690e45e821307260a129a49b2ea1c7a7867cdce066aeba81c8df12971e2ac"
+    },
+    {
+      "page": 82,
+      "cuz": 5,
+      "file": "sayfa_82.mp3",
+      "bytes": 483308,
+      "durationMs": 60370,
+      "sha256": "d3eeffa5b179912dc0103bad704379718a47a351deb1046b7c1a1bdd8cafebcb"
+    },
+    {
+      "page": 83,
+      "cuz": 5,
+      "file": "sayfa_83.mp3",
+      "bytes": 533420,
+      "durationMs": 66635,
+      "sha256": "da9214e5073e818f75bdd94913beee7710e9c3e1895be13702b6cbf562155980"
+    },
+    {
+      "page": 84,
+      "cuz": 5,
+      "file": "sayfa_84.mp3",
+      "bytes": 601388,
+      "durationMs": 75140,
+      "sha256": "79e056ebb96a5fd9c10cfbe8171b6005ac2c246cf3daf4b5424ad48d61084ae1"
+    },
+    {
+      "page": 85,
+      "cuz": 5,
+      "file": "sayfa_85.mp3",
+      "bytes": 588428,
+      "durationMs": 73510,
+      "sha256": "f6ccece1becd0a8ad9e91945d317362bacff3a721cc2f6e1d5e9540ffb83571c"
+    },
+    {
+      "page": 86,
+      "cuz": 5,
+      "file": "sayfa_86.mp3",
+      "bytes": 598508,
+      "durationMs": 74765,
+      "sha256": "6c47dc67991b5ce5b6906b94834bee9eec10fdd178f60ff17bedc4559fafed5d"
+    },
+    {
+      "page": 87,
+      "cuz": 5,
+      "file": "sayfa_87.mp3",
+      "bytes": 469196,
+      "durationMs": 58590,
+      "sha256": "d92f777ed7dbc5b6f6031c9d140286f00e37da1e3eeae5728dce308b509a036c"
+    },
+    {
+      "page": 88,
+      "cuz": 5,
+      "file": "sayfa_88.mp3",
+      "bytes": 550412,
+      "durationMs": 68765,
+      "sha256": "2fbdf2802f2cecd89d7a66d6f8af92d88460d94e401f6a3454d8ad344cc5dfa8"
+    },
+    {
+      "page": 89,
+      "cuz": 5,
+      "file": "sayfa_89.mp3",
+      "bytes": 650060,
+      "durationMs": 81210,
+      "sha256": "68067e8d259798429869e1c4dd985af5c8bc65ac5d4236ed56664c468232860a"
+    },
+    {
+      "page": 90,
+      "cuz": 5,
+      "file": "sayfa_90.mp3",
+      "bytes": 561356,
+      "durationMs": 70155,
+      "sha256": "bf4de5345d87c964ec9d911931f0539ed4be1d1266d0956bf7061eb6a2b805a6"
+    },
+    {
+      "page": 91,
+      "cuz": 5,
+      "file": "sayfa_91.mp3",
+      "bytes": 583244,
+      "durationMs": 72840,
+      "sha256": "82a91fa051ac976d344a1ed6380b03e8565f877f8893bdf5dcaf74245f869e20"
+    },
+    {
+      "page": 92,
+      "cuz": 5,
+      "file": "sayfa_92.mp3",
+      "bytes": 510092,
+      "durationMs": 63715,
+      "sha256": "821dad48e20dea80af79d5f4a9e7d5afd27a383e2afe82bc58814af4d76e3a68"
+    },
+    {
+      "page": 93,
+      "cuz": 5,
+      "file": "sayfa_93.mp3",
+      "bytes": 674540,
+      "durationMs": 84290,
+      "sha256": "709a16760727c43db14ea7eb3f47188fdb5408cffd7c68dae3d873c5079c2d7f"
+    },
+    {
+      "page": 94,
+      "cuz": 5,
+      "file": "sayfa_94.mp3",
+      "bytes": 586412,
+      "durationMs": 73255,
+      "sha256": "75314a5c45a1dfa4157b891ec21d5b980d45d9cbc9aa5ef90529394482281419"
+    },
+    {
+      "page": 95,
+      "cuz": 5,
+      "file": "sayfa_95.mp3",
+      "bytes": 618092,
+      "durationMs": 77225,
+      "sha256": "653e5b2b52fc9297d499c9f0625ff4e4173b71c0085c92ce8aa9271458cb9eb1"
+    },
+    {
+      "page": 96,
+      "cuz": 5,
+      "file": "sayfa_96.mp3",
+      "bytes": 609164,
+      "durationMs": 76115,
+      "sha256": "e4dbdefff27c00b1c4d199f64ab8f8168edcf04a0cab4463f2d612d55b7aa5a0"
+    },
+    {
+      "page": 97,
+      "cuz": 5,
+      "file": "sayfa_97.mp3",
+      "bytes": 634508,
+      "durationMs": 79270,
+      "sha256": "67fa1026e89bca82c753339a45f0bd2ccdf277a1fa7bec8100d6b408e4a2b775"
+    },
+    {
+      "page": 98,
+      "cuz": 5,
+      "file": "sayfa_98.mp3",
+      "bytes": 601676,
+      "durationMs": 75155,
+      "sha256": "8a18e55fed1593ff1f1bc2571ff478c163fcf53f1c42c121d48e4ddbb27e946d"
+    },
+    {
+      "page": 99,
+      "cuz": 5,
+      "file": "sayfa_99.mp3",
+      "bytes": 698732,
+      "durationMs": 87310,
+      "sha256": "6b215399d041b7861f84dc42457931edce7f4ba164d8c10395d6ce68f38bfaf0"
+    },
+    {
+      "page": 100,
+      "cuz": 5,
+      "file": "sayfa_100.mp3",
+      "bytes": 694700,
+      "durationMs": 86747,
+      "sha256": "8eb43c440e53555471294accc03367cb097f1c4aea869c0823670df1780a0f8a"
+    },
+    {
+      "page": 101,
+      "cuz": 6,
+      "file": "sayfa_101.mp3",
+      "bytes": 642860,
+      "durationMs": 80305,
+      "sha256": "eaff953b6c63e57e3405a7c7264eaec2b3c582b856a6561cd6a1abeec3441960"
+    },
+    {
+      "page": 102,
+      "cuz": 6,
+      "file": "sayfa_102.mp3",
+      "bytes": 595916,
+      "durationMs": 74450,
+      "sha256": "95082417376171e6de8f752c975839e3d38368b4f1008594fa0db0b5fa14b3bf"
+    },
+    {
+      "page": 103,
+      "cuz": 6,
+      "file": "sayfa_103.mp3",
+      "bytes": 542348,
+      "durationMs": 67750,
+      "sha256": "5fbc8acd768adadfde160271ba299f84cd256744d2c9c28a74e2febed192cb0d"
+    },
+    {
+      "page": 104,
+      "cuz": 6,
+      "file": "sayfa_104.mp3",
+      "bytes": 538604,
+      "durationMs": 67310,
+      "sha256": "ee960d31fc5b88ac3479e1bcb2ae1b79ae010c4e9409581b0cacbca55f25a96d"
+    },
+    {
+      "page": 105,
+      "cuz": 6,
+      "file": "sayfa_105.mp3",
+      "bytes": 528524,
+      "durationMs": 66025,
+      "sha256": "7937f3c5c4f636507ae9a79d7d45649b160cdc00a0d70a0ef952105119b85438"
+    },
+    {
+      "page": 106,
+      "cuz": 6,
+      "file": "sayfa_106.mp3",
+      "bytes": 591596,
+      "durationMs": 73910,
+      "sha256": "f4cdf58db3a6a8f134b970af7023f510f7b543b1c76c6927c41cb8dfa0a2a95f"
+    },
+    {
+      "page": 107,
+      "cuz": 6,
+      "file": "sayfa_107.mp3",
+      "bytes": 523052,
+      "durationMs": 65310,
+      "sha256": "db6a2061f92d7116c771e9fb329db7a46c751ad9ec656943f65320ca9949d9be"
+    },
+    {
+      "page": 108,
+      "cuz": 6,
+      "file": "sayfa_108.mp3",
+      "bytes": 501452,
+      "durationMs": 62650,
+      "sha256": "509c2176e00b7039c470ebeb78a80d62c22e8680c42ad1c51baa6fb1f6b35e6c"
+    },
+    {
+      "page": 109,
+      "cuz": 6,
+      "file": "sayfa_109.mp3",
+      "bytes": 434060,
+      "durationMs": 54235,
+      "sha256": "0e75000e5c3a8c7651f4aba1c10129478b9f7ae2db18c08d9f1cbe0b59c43dce"
+    },
+    {
+      "page": 110,
+      "cuz": 6,
+      "file": "sayfa_110.mp3",
+      "bytes": 656684,
+      "durationMs": 82010,
+      "sha256": "f866d856f86cc711b1f0b958f5d2353ab8f0ff5f1172cdcb53664fdb5b244e63"
+    },
+    {
+      "page": 111,
+      "cuz": 6,
+      "file": "sayfa_111.mp3",
+      "bytes": 595628,
+      "durationMs": 74445,
+      "sha256": "c6726e3b26d49e355fbe54df504180fd51367fb1307417bd0c447968d18b37aa"
+    },
+    {
+      "page": 112,
+      "cuz": 6,
+      "file": "sayfa_112.mp3",
+      "bytes": 585548,
+      "durationMs": 73130,
+      "sha256": "d2bf10cfb17ac088c3149d24a9f77002f706c8f2736c3adb1b7a1bef5c40aab8"
+    },
+    {
+      "page": 113,
+      "cuz": 6,
+      "file": "sayfa_113.mp3",
+      "bytes": 506924,
+      "durationMs": 63320,
+      "sha256": "ba5a8e904465925e547820980716ab01573624feabd8f457ea60b6561245f689"
+    },
+    {
+      "page": 114,
+      "cuz": 6,
+      "file": "sayfa_114.mp3",
+      "bytes": 506636,
+      "durationMs": 63315,
+      "sha256": "054d401cd4f45b4ad602d900f92cd3c3d2668bccd7eb34951b4b84d21ae768b2"
+    },
+    {
+      "page": 115,
+      "cuz": 6,
+      "file": "sayfa_115.mp3",
+      "bytes": 675980,
+      "durationMs": 84455,
+      "sha256": "b0fc6917e04a1a32978e1759f982baea02456e3344ddf817aa81377df4db6d28"
+    },
+    {
+      "page": 116,
+      "cuz": 6,
+      "file": "sayfa_116.mp3",
+      "bytes": 756908,
+      "durationMs": 94545,
+      "sha256": "d1ff5b7c2ad95a6ebd12823e3d112f5ec83f31dc975fbfd7b4e05f882209d150"
+    },
+    {
+      "page": 117,
+      "cuz": 6,
+      "file": "sayfa_117.mp3",
+      "bytes": 709676,
+      "durationMs": 88670,
+      "sha256": "28491f4d3c179f09c08f024cecc2a15bcfc3784751314245260bf59094db6cb3"
+    },
+    {
+      "page": 118,
+      "cuz": 6,
+      "file": "sayfa_118.mp3",
+      "bytes": 579212,
+      "durationMs": 72375,
+      "sha256": "58268ce9f4c803db1480e4ff9ef02edb2f460f68c95509fcc4c51d8357f99d01"
+    },
+    {
+      "page": 119,
+      "cuz": 6,
+      "file": "sayfa_119.mp3",
+      "bytes": 571724,
+      "durationMs": 71410,
+      "sha256": "cc2579f612ffbf68a5eb6d1191ffd54b9a38cbdb33df89ad6ac3937fd4bf457f"
+    },
+    {
+      "page": 120,
+      "cuz": 6,
+      "file": "sayfa_120.mp3",
+      "bytes": 539756,
+      "durationMs": 67395,
+      "sha256": "90c32b97cdd5320b8788095a5f174d4e11d713c9726f8bde8d0dfa0f3d8d5fc0"
+    },
+    {
+      "page": 121,
+      "cuz": 7,
+      "file": "sayfa_121.mp3",
+      "bytes": 707948,
+      "durationMs": 88440,
+      "sha256": "ff6643a3520ad64cfc8caf42611040f202870120e2f2a94c43ad81edd04c17b9"
+    },
+    {
+      "page": 122,
+      "cuz": 7,
+      "file": "sayfa_122.mp3",
+      "bytes": 660428,
+      "durationMs": 82535,
+      "sha256": "3f2917fee9c318a927709c80b4a2f16a143a1aeeaa7db1b9339edf176789559d"
+    },
+    {
+      "page": 123,
+      "cuz": 7,
+      "file": "sayfa_123.mp3",
+      "bytes": 586988,
+      "durationMs": 73315,
+      "sha256": "073e9d07a3c440418065eeaa830503fb2a3ea06e295705f35e5a5088ed012849"
+    },
+    {
+      "page": 124,
+      "cuz": 7,
+      "file": "sayfa_124.mp3",
+      "bytes": 639116,
+      "durationMs": 79865,
+      "sha256": "7af24ffdfde46f11903b79bcbaf09b2e6af37bd02604d6398af043de3cc0a865"
+    },
+    {
+      "page": 125,
+      "cuz": 7,
+      "file": "sayfa_125.mp3",
+      "bytes": 611756,
+      "durationMs": 76410,
+      "sha256": "87e854a89564ecf2c5afc5fe39da4383564fd536267d2242dd4595c42dfd18f7"
+    },
+    {
+      "page": 126,
+      "cuz": 7,
+      "file": "sayfa_126.mp3",
+      "bytes": 703628,
+      "durationMs": 87910,
+      "sha256": "b0efd8bc8e158b373c735438f5b88914cc5d4781718ae4366928c0fc922baa24"
+    },
+    {
+      "page": 127,
+      "cuz": 7,
+      "file": "sayfa_127.mp3",
+      "bytes": 599084,
+      "durationMs": 74860,
+      "sha256": "33392f9d9a4f16346127056c42b68d0ef6df820b865f9432dcad0b800e249c38"
+    },
+    {
+      "page": 128,
+      "cuz": 7,
+      "file": "sayfa_128.mp3",
+      "bytes": 585836,
+      "durationMs": 73195,
+      "sha256": "024f757d5b835d50081e32368ffe87bc0d3766541a34719865b155f34d87b678"
+    },
+    {
+      "page": 129,
+      "cuz": 7,
+      "file": "sayfa_129.mp3",
+      "bytes": 880748,
+      "durationMs": 110040,
+      "sha256": "712089676eb2f1f354951f79433ec6e133c2755773ba0693556571e557283278"
+    },
+    {
+      "page": 130,
+      "cuz": 7,
+      "file": "sayfa_130.mp3",
+      "bytes": 784556,
+      "durationMs": 98025,
+      "sha256": "bf914ea32a198a3cf8e5dfc283c34c4f166f35f90a2d3b8115aa217e28e833a0"
+    },
+    {
+      "page": 131,
+      "cuz": 7,
+      "file": "sayfa_131.mp3",
+      "bytes": 636812,
+      "durationMs": 79545,
+      "sha256": "83633e03fd2efd9ca3127f10731287737fdfe61bf871001c8b3e01681caa8a27"
+    },
+    {
+      "page": 132,
+      "cuz": 7,
+      "file": "sayfa_132.mp3",
+      "bytes": 535436,
+      "durationMs": 66920,
+      "sha256": "5d212e0e44031f8266ec2c62d85a690fe824450900c618d4ef783bd758b0163b"
+    },
+    {
+      "page": 133,
+      "cuz": 7,
+      "file": "sayfa_133.mp3",
+      "bytes": 616652,
+      "durationMs": 77015,
+      "sha256": "402752018b9377fd5ee2b9d5b9513f0d1810f6e6934d425e1125dc6dd86223a5"
+    },
+    {
+      "page": 134,
+      "cuz": 7,
+      "file": "sayfa_134.mp3",
+      "bytes": 626156,
+      "durationMs": 78255,
+      "sha256": "c0a9db54382fed5492c303ee70abab22b8671db6cca90ae7563692ec19f4673c"
+    },
+    {
+      "page": 135,
+      "cuz": 7,
+      "file": "sayfa_135.mp3",
+      "bytes": 507500,
+      "durationMs": 63375,
+      "sha256": "cdd16e2609085ecede2bd5aca8076e4b6ecc1a659c4523e8170a32762e764cc3"
+    },
+    {
+      "page": 136,
+      "cuz": 7,
+      "file": "sayfa_136.mp3",
+      "bytes": 543500,
+      "durationMs": 67915,
+      "sha256": "8ff13d43fb0ccaf1d1f5e654f71ad398ce540e10096eb5b75145fbfef5364864"
+    },
+    {
+      "page": 137,
+      "cuz": 7,
+      "file": "sayfa_137.mp3",
+      "bytes": 553004,
+      "durationMs": 69055,
+      "sha256": "82ef968a904da8e0a6f817e2a455e48849f41b7f7da8cface82a6c0ccad32650"
+    },
+    {
+      "page": 138,
+      "cuz": 7,
+      "file": "sayfa_138.mp3",
+      "bytes": 662444,
+      "durationMs": 82765,
+      "sha256": "3a14b4c974cd4e379bc0ef90c1f8877f35c0a3ab21876a4a71ec987ca88dca87"
+    },
+    {
+      "page": 139,
+      "cuz": 7,
+      "file": "sayfa_139.mp3",
+      "bytes": 714572,
+      "durationMs": 89285,
+      "sha256": "22b43c7b36ce8e576956ba099af26202d928a1db83436fa843a0dbbbf8cb0672"
+    },
+    {
+      "page": 140,
+      "cuz": 7,
+      "file": "sayfa_140.mp3",
+      "bytes": 635084,
+      "durationMs": 79304,
+      "sha256": "e543a8e8d2e1e65d5bce0a5dc0cb696683ab440497519d8cb1b6fade53bf893f"
+    },
+    {
+      "page": 141,
+      "cuz": 8,
+      "file": "sayfa_141.mp3",
+      "bytes": 696428,
+      "durationMs": 87015,
+      "sha256": "ca46e5d80117e38a0d4018e4caf33dc540aea960d1292bc8e68e109ae565ceda"
+    },
+    {
+      "page": 142,
+      "cuz": 8,
+      "file": "sayfa_142.mp3",
+      "bytes": 602252,
+      "durationMs": 75245,
+      "sha256": "f8ea0b6c19663b02f943385bdbda2f456f984419e5db761543e811c97dab798b"
+    },
+    {
+      "page": 143,
+      "cuz": 8,
+      "file": "sayfa_143.mp3",
+      "bytes": 603692,
+      "durationMs": 75430,
+      "sha256": "0e538fe8e534a00f2ed34c97ff6cab4d6ee3b12bf3c3c39ec04d3df1a232a868"
+    },
+    {
+      "page": 144,
+      "cuz": 8,
+      "file": "sayfa_144.mp3",
+      "bytes": 490508,
+      "durationMs": 61250,
+      "sha256": "c84b1011850025832e5840e6e35f46ee12a07ec681ac1f6f6a4023cf52202932"
+    },
+    {
+      "page": 145,
+      "cuz": 8,
+      "file": "sayfa_145.mp3",
+      "bytes": 554732,
+      "durationMs": 69295,
+      "sha256": "faf79ec01da3c8af14943887c871305103cbda3fd65ebf91bd75ebaf2cc1d41c"
+    },
+    {
+      "page": 146,
+      "cuz": 8,
+      "file": "sayfa_146.mp3",
+      "bytes": 567980,
+      "durationMs": 70980,
+      "sha256": "499c5d7865149c1c9acf8a159a30831adb9b3c283b12faf6a98de39a79bf218d"
+    },
+    {
+      "page": 147,
+      "cuz": 8,
+      "file": "sayfa_147.mp3",
+      "bytes": 564236,
+      "durationMs": 70485,
+      "sha256": "c8920d97cc8d2bcbaa836ec4bfa4b80d957ac5c28d8828dbc0221ea294a8135d"
+    },
+    {
+      "page": 148,
+      "cuz": 8,
+      "file": "sayfa_148.mp3",
+      "bytes": 562508,
+      "durationMs": 70245,
+      "sha256": "3be0f6ffc36d7caac548a7bdc3475e4a969612f46b4152a7a49e70a4af7a9678"
+    },
+    {
+      "page": 149,
+      "cuz": 8,
+      "file": "sayfa_149.mp3",
+      "bytes": 623276,
+      "durationMs": 77890,
+      "sha256": "0c7a66d5a6a8f0fc3e7476640ac58347b21225955ef97d785abd9a3dc454f31b"
+    },
+    {
+      "page": 150,
+      "cuz": 8,
+      "file": "sayfa_150.mp3",
+      "bytes": 550988,
+      "durationMs": 68840,
+      "sha256": "841ec045ff311dd9b62f8aeacecfc1c82b97c3fc5008688ec496668db0e5c052"
+    },
+    {
+      "page": 151,
+      "cuz": 8,
+      "file": "sayfa_151.mp3",
+      "bytes": 628460,
+      "durationMs": 78500,
+      "sha256": "03b1adfa5592a6c0f089a3aa08a9505bc4ae449079434bc2c65b2252b3a3dea3"
+    },
+    {
+      "page": 152,
+      "cuz": 8,
+      "file": "sayfa_152.mp3",
+      "bytes": 604844,
+      "durationMs": 75580,
+      "sha256": "e180009c9e269af7a6ff8d76b4033fda289129b449dece79b05c04d11b69d261"
+    },
+    {
+      "page": 153,
+      "cuz": 8,
+      "file": "sayfa_153.mp3",
+      "bytes": 643724,
+      "durationMs": 80420,
+      "sha256": "b6aa697490747f8220e1e4fee529f9ddb151e87db816f9ddb0bb5502fde5e8a7"
+    },
+    {
+      "page": 154,
+      "cuz": 8,
+      "file": "sayfa_154.mp3",
+      "bytes": 596492,
+      "durationMs": 74500,
+      "sha256": "fc33fa0073c07fc24c8776904a07151dff538c85cc59c119a06dfdbbe496b081"
+    },
+    {
+      "page": 155,
+      "cuz": 8,
+      "file": "sayfa_155.mp3",
+      "bytes": 593612,
+      "durationMs": 74165,
+      "sha256": "156bbd8c6dc0e905d88137988e55658a4bf90b00eea2fd57caa20226529f5145"
+    },
+    {
+      "page": 156,
+      "cuz": 8,
+      "file": "sayfa_156.mp3",
+      "bytes": 561932,
+      "durationMs": 70210,
+      "sha256": "867ec1e86792cd4395ffd30dc0aaea7953e0739bd321a6618bc79511bb214fc6"
+    },
+    {
+      "page": 157,
+      "cuz": 8,
+      "file": "sayfa_157.mp3",
+      "bytes": 547820,
+      "durationMs": 68430,
+      "sha256": "fb66811b5df90e39a3e8a72a0e8ef6eaa780113d4347c38b8d26a2b340cbc6d5"
+    },
+    {
+      "page": 158,
+      "cuz": 8,
+      "file": "sayfa_158.mp3",
+      "bytes": 565100,
+      "durationMs": 70600,
+      "sha256": "3b30c7c69241d9a7d7df7f16de13e6fab7a5b4d96ad2a7eada3f4d001bf7faf3"
+    },
+    {
+      "page": 159,
+      "cuz": 8,
+      "file": "sayfa_159.mp3",
+      "bytes": 518444,
+      "durationMs": 64765,
+      "sha256": "3417106cdb918570aba112909d08dec0b0f6d7bf7ed51b3dc03981f516e18911"
+    },
+    {
+      "page": 160,
+      "cuz": 8,
+      "file": "sayfa_160.mp3",
+      "bytes": 506060,
+      "durationMs": 63170,
+      "sha256": "64a53f628eec034b1b7f097b4864d38be4d43fc0e929e2399cd2f097cdb763d4"
+    },
+    {
+      "page": 161,
+      "cuz": 9,
+      "file": "sayfa_161.mp3",
+      "bytes": 642284,
+      "durationMs": 80235,
+      "sha256": "55e08db23c74d6693a461f798386c8282f13f3050d544cdb35234bbcef6ac0dd"
+    },
+    {
+      "page": 162,
+      "cuz": 9,
+      "file": "sayfa_162.mp3",
+      "bytes": 536588,
+      "durationMs": 67055,
+      "sha256": "38590ebf8c3e02037a3ccb3327a7fe8da10082571c68d0641d7699ebf6b99e19"
+    },
+    {
+      "page": 163,
+      "cuz": 9,
+      "file": "sayfa_163.mp3",
+      "bytes": 550700,
+      "durationMs": 68775,
+      "sha256": "c9dd543bcd94b2b38e95571fb9631e93cad62dc9380a3754f63c69b9e16be426"
+    },
+    {
+      "page": 164,
+      "cuz": 9,
+      "file": "sayfa_164.mp3",
+      "bytes": 597932,
+      "durationMs": 74705,
+      "sha256": "3b5213a70681759ef3e25368f92aa03975c065e47c472fefec6190eeeccaf1c1"
+    },
+    {
+      "page": 165,
+      "cuz": 9,
+      "file": "sayfa_165.mp3",
+      "bytes": 567404,
+      "durationMs": 70895,
+      "sha256": "7d549dad2bddd41c276741d951740526fe5ddd852e4f5d41081df6689d28b2d7"
+    },
+    {
+      "page": 166,
+      "cuz": 9,
+      "file": "sayfa_166.mp3",
+      "bytes": 567980,
+      "durationMs": 70930,
+      "sha256": "879df9df101b1be6aa6bccb6638e70815a685e59b48ecc4b469b0adac1f67700"
+    },
+    {
+      "page": 167,
+      "cuz": 9,
+      "file": "sayfa_167.mp3",
+      "bytes": 563660,
+      "durationMs": 70425,
+      "sha256": "1a99c9786dc95a449def7ef67fc13696e41db060f5276cd39e92cfd64bcc949d"
+    },
+    {
+      "page": 168,
+      "cuz": 9,
+      "file": "sayfa_168.mp3",
+      "bytes": 598220,
+      "durationMs": 74735,
+      "sha256": "e36b44d95271191fb2b95e35361d275e36841ab75c3632742c2a34ef8ff456a2"
+    },
+    {
+      "page": 169,
+      "cuz": 9,
+      "file": "sayfa_169.mp3",
+      "bytes": 549260,
+      "durationMs": 68610,
+      "sha256": "e8d146add21442793299b3072f768adad628b8821a48ac5c086a8fb086516193"
+    },
+    {
+      "page": 170,
+      "cuz": 9,
+      "file": "sayfa_170.mp3",
+      "bytes": 497420,
+      "durationMs": 62140,
+      "sha256": "5d23df93335be9572e352aee7356a28181e689b77c857a5b5d0984c19a15acc7"
+    },
+    {
+      "page": 171,
+      "cuz": 9,
+      "file": "sayfa_171.mp3",
+      "bytes": 586700,
+      "durationMs": 73320,
+      "sha256": "99bad0609c48bac928259478308972a43cb487e0db44c7cf799f867a56010611"
+    },
+    {
+      "page": 172,
+      "cuz": 9,
+      "file": "sayfa_172.mp3",
+      "bytes": 580940,
+      "durationMs": 72575,
+      "sha256": "1070912c12240a6f0eedef845e06f868109fc9f49c69438702e570548ef63e03"
+    },
+    {
+      "page": 173,
+      "cuz": 9,
+      "file": "sayfa_173.mp3",
+      "bytes": 643436,
+      "durationMs": 80365,
+      "sha256": "5b25d3ad1e1c30f18020cf09a4fb83c55ab86ba3160ff6cf4d9c79c02c8b18a2"
+    },
+    {
+      "page": 174,
+      "cuz": 9,
+      "file": "sayfa_174.mp3",
+      "bytes": 547244,
+      "durationMs": 68380,
+      "sha256": "1745009555296517c2c88dd4c976fef9c9ad51a6f532875baa69b60413f8873a"
+    },
+    {
+      "page": 175,
+      "cuz": 9,
+      "file": "sayfa_175.mp3",
+      "bytes": 534284,
+      "durationMs": 66755,
+      "sha256": "c22521d8c28423766d3dcf714985f682ac81ae6975ad66080831f2df24cc97e2"
+    },
+    {
+      "page": 176,
+      "cuz": 9,
+      "file": "sayfa_176.mp3",
+      "bytes": 499148,
+      "durationMs": 62320,
+      "sha256": "48a70909bb2f8382c3e680bb6ba8b17a02d50f408a28f61926c581aeaa6676f7"
+    },
+    {
+      "page": 177,
+      "cuz": 9,
+      "file": "sayfa_177.mp3",
+      "bytes": 577772,
+      "durationMs": 72185,
+      "sha256": "2bdaaaae98a6c28a959a1eb38e03a6aa0158891b320cc385bb1a3f22b96cc931"
+    },
+    {
+      "page": 178,
+      "cuz": 9,
+      "file": "sayfa_178.mp3",
+      "bytes": 523340,
+      "durationMs": 65395,
+      "sha256": "39101036b3976ca3730a1a8b4595af21971e3380e5a3b2532674f673ec8b0e73"
+    },
+    {
+      "page": 179,
+      "cuz": 9,
+      "file": "sayfa_179.mp3",
+      "bytes": 539756,
+      "durationMs": 67425,
+      "sha256": "8a915284b0af78efdecae3849961c509ba3b50283462d63f94a3cf71e5eead9a"
+    },
+    {
+      "page": 180,
+      "cuz": 9,
+      "file": "sayfa_180.mp3",
+      "bytes": 543212,
+      "durationMs": 67811,
+      "sha256": "6ea3e6dd6a7736c6f5b8521b8db28b9f2be1d0efca994dbd3ba0507eba02d406"
+    },
+    {
+      "page": 181,
+      "cuz": 10,
+      "file": "sayfa_181.mp3",
+      "bytes": 617516,
+      "durationMs": 77145,
+      "sha256": "dd6156c8630a87a6e518c5f60536d5b36aae1d0314dc4c7c5af4e5c1fc8dfd42"
+    },
+    {
+      "page": 182,
+      "cuz": 10,
+      "file": "sayfa_182.mp3",
+      "bytes": 608588,
+      "durationMs": 76050,
+      "sha256": "e0625537725a7500abe1a9d8bb9524aa2056f771e09d58d6f7231f4fdaee1d8f"
+    },
+    {
+      "page": 183,
+      "cuz": 10,
+      "file": "sayfa_183.mp3",
+      "bytes": 637964,
+      "durationMs": 79685,
+      "sha256": "d9e61ebc7f88252a4c2549f261ad51f8d45a042c0f3056d6870c0ee5b7291657"
+    },
+    {
+      "page": 184,
+      "cuz": 10,
+      "file": "sayfa_184.mp3",
+      "bytes": 642572,
+      "durationMs": 80280,
+      "sha256": "863691ad0514c277003ce38e2c0290528f41081d76575ac37414dbb9db835a93"
+    },
+    {
+      "page": 185,
+      "cuz": 10,
+      "file": "sayfa_185.mp3",
+      "bytes": 639404,
+      "durationMs": 79895,
+      "sha256": "556f2304e01927c722bb4d7356b6260ba7e2a8c7ed6c28a806f920f328c26bb7"
+    },
+    {
+      "page": 186,
+      "cuz": 10,
+      "file": "sayfa_186.mp3",
+      "bytes": 603404,
+      "durationMs": 75395,
+      "sha256": "5ba93b44a9a8d9008ec7a0dc3146be6919d606e8135f1a8d18fa63efcd5fe79a"
+    },
+    {
+      "page": 187,
+      "cuz": 10,
+      "file": "sayfa_187.mp3",
+      "bytes": 571436,
+      "durationMs": 71385,
+      "sha256": "8d48aa2668787d355e23d14639a6260f0d2523928539445d528eaa10707476b3"
+    },
+    {
+      "page": 188,
+      "cuz": 10,
+      "file": "sayfa_188.mp3",
+      "bytes": 642284,
+      "durationMs": 80220,
+      "sha256": "34a8a74084c2161c906af75b640a86317ffa433f911673f1f5ac7855ada67a20"
+    },
+    {
+      "page": 189,
+      "cuz": 10,
+      "file": "sayfa_189.mp3",
+      "bytes": 614924,
+      "durationMs": 76840,
+      "sha256": "410e9334f248dfd60539a111f63392c7605fe23591aa35c5443d01f80dd2ca36"
+    },
+    {
+      "page": 190,
+      "cuz": 10,
+      "file": "sayfa_190.mp3",
+      "bytes": 574604,
+      "durationMs": 71790,
+      "sha256": "e29025dc302d20b90f553b8ea83ff5e2eaafe533d98dd8e9f011c9169f55fe00"
+    },
+    {
+      "page": 191,
+      "cuz": 10,
+      "file": "sayfa_191.mp3",
+      "bytes": 617228,
+      "durationMs": 77110,
+      "sha256": "88e6c7ee22ab152f755f266cfaa28a8a8441e0e84722f9b51689e15b20f2eb8e"
+    },
+    {
+      "page": 192,
+      "cuz": 10,
+      "file": "sayfa_192.mp3",
+      "bytes": 594476,
+      "durationMs": 74255,
+      "sha256": "ea3cc4474870dd37de7c42e1ec44bcb15a8a8e05a6f2c2ce0529e2f3f54c84de"
+    },
+    {
+      "page": 193,
+      "cuz": 10,
+      "file": "sayfa_193.mp3",
+      "bytes": 593612,
+      "durationMs": 74170,
+      "sha256": "b72eb715f3ae51c1db895a305f0764794099ab2b6c6d7f86e0fac58c0aa48c01"
+    },
+    {
+      "page": 194,
+      "cuz": 10,
+      "file": "sayfa_194.mp3",
+      "bytes": 566828,
+      "durationMs": 70820,
+      "sha256": "2be60236e2f11cdbaf1b3ecf9535eaea5b5fcd2524d55d5c18280b989178e790"
+    },
+    {
+      "page": 195,
+      "cuz": 10,
+      "file": "sayfa_195.mp3",
+      "bytes": 557324,
+      "durationMs": 69620,
+      "sha256": "d1a51e53736b53d3551d41dde22bd63c9a0d9356146b43ffc754d5f0a7cbec82"
+    },
+    {
+      "page": 196,
+      "cuz": 10,
+      "file": "sayfa_196.mp3",
+      "bytes": 503756,
+      "durationMs": 62925,
+      "sha256": "71fb56642c142cb586ce2aa4fccca76ae49a6d6261eaf271a1b8c07eacc9433a"
+    },
+    {
+      "page": 197,
+      "cuz": 10,
+      "file": "sayfa_197.mp3",
+      "bytes": 546380,
+      "durationMs": 68255,
+      "sha256": "3870b7437d1c6cc2d993c8a90d266a1db660676198c12fe921b121eccf3f4efd"
+    },
+    {
+      "page": 198,
+      "cuz": 10,
+      "file": "sayfa_198.mp3",
+      "bytes": 552716,
+      "durationMs": 69040,
+      "sha256": "840db87ba03a1d7c55256a9d5322f4a9363f7994e7403296695c3978356efaae"
+    },
+    {
+      "page": 199,
+      "cuz": 10,
+      "file": "sayfa_199.mp3",
+      "bytes": 621836,
+      "durationMs": 77675,
+      "sha256": "3e80239971bcfaabdbe8838915d82d5b15c1a89e7bf1b000cb458f9820167bb5"
+    },
+    {
+      "page": 200,
+      "cuz": 10,
+      "file": "sayfa_200.mp3",
+      "bytes": 564524,
+      "durationMs": 70483,
+      "sha256": "e7156d7fd7e7c3eb6bdfe0fcde60bbc9cc7b35bf36b6b9e9bbe2a23942c7b06a"
+    },
+    {
+      "page": 201,
+      "cuz": 11,
+      "file": "sayfa_201.mp3",
+      "bytes": 646028,
+      "durationMs": 80720,
+      "sha256": "29cee0ac008ac60efb630fe7698ce575c3617966e4d3461869c40f9079845ddf"
+    },
+    {
+      "page": 202,
+      "cuz": 11,
+      "file": "sayfa_202.mp3",
+      "bytes": 640844,
+      "durationMs": 80065,
+      "sha256": "11c9ea6a0579b61bf05450e4b6ac6ed227325de744d520d8ca06f7806582b281"
+    },
+    {
+      "page": 203,
+      "cuz": 11,
+      "file": "sayfa_203.mp3",
+      "bytes": 620972,
+      "durationMs": 77585,
+      "sha256": "32928291f5eed9f27f33a47e6bf2d181babbb7e824deafa5a02790f2c4d3010f"
+    },
+    {
+      "page": 204,
+      "cuz": 11,
+      "file": "sayfa_204.mp3",
+      "bytes": 600236,
+      "durationMs": 74960,
+      "sha256": "180ff5816ce23315a880f53b1647213a69ddea362baba1fc2b57168196aa0516"
+    },
+    {
+      "page": 205,
+      "cuz": 11,
+      "file": "sayfa_205.mp3",
+      "bytes": 658988,
+      "durationMs": 82350,
+      "sha256": "544e06e34a0eebefabcda840f1657e4336d3b9f42d84a926eb49da3503c2de72"
+    },
+    {
+      "page": 206,
+      "cuz": 11,
+      "file": "sayfa_206.mp3",
+      "bytes": 570284,
+      "durationMs": 71225,
+      "sha256": "4cb0dc83167db460416c2ccf748b0211c1ba7038c5993bab6b6228377173acfb"
+    },
+    {
+      "page": 207,
+      "cuz": 11,
+      "file": "sayfa_207.mp3",
+      "bytes": 640268,
+      "durationMs": 80010,
+      "sha256": "bff9650a24449842798dfcd47a455251164596e1760aa29233e4a935ed694a3c"
+    },
+    {
+      "page": 208,
+      "cuz": 11,
+      "file": "sayfa_208.mp3",
+      "bytes": 665324,
+      "durationMs": 83130,
+      "sha256": "5a20fc7646ae1f8220cf2aa2e88914f18f2fc401b8dba4dcc98ad8a81eddaaf6"
+    },
+    {
+      "page": 209,
+      "cuz": 11,
+      "file": "sayfa_209.mp3",
+      "bytes": 642572,
+      "durationMs": 80280,
+      "sha256": "acc1fd95e1175876a330aa9d9434c0a97136ccf36fb800860ef4926a2ab44153"
+    },
+    {
+      "page": 210,
+      "cuz": 11,
+      "file": "sayfa_210.mp3",
+      "bytes": 759788,
+      "durationMs": 94915,
+      "sha256": "fdfb24719fafdb083a1c3cb1b7508b4d54e7a5e469b3b1a192120856939f980c"
+    },
+    {
+      "page": 211,
+      "cuz": 11,
+      "file": "sayfa_211.mp3",
+      "bytes": 688076,
+      "durationMs": 85960,
+      "sha256": "ca45bfacd46de918048ebb53b4fe68e3ca0ced4a4160648b19e0243e0cebdf0d"
+    },
+    {
+      "page": 212,
+      "cuz": 11,
+      "file": "sayfa_212.mp3",
+      "bytes": 690956,
+      "durationMs": 86330,
+      "sha256": "3510b9e63e6b93c78864dd59fd2d1c8601596289adfba0e7c9b9a3007ccb3088"
+    },
+    {
+      "page": 213,
+      "cuz": 11,
+      "file": "sayfa_213.mp3",
+      "bytes": 703628,
+      "durationMs": 87910,
+      "sha256": "27d39800c2a84cfa48f0f2add267a889ef5e063b3134dd2de21d8472bb7ccbc5"
+    },
+    {
+      "page": 214,
+      "cuz": 11,
+      "file": "sayfa_214.mp3",
+      "bytes": 610892,
+      "durationMs": 76340,
+      "sha256": "4fd9efc4ae7ac81747309bc30a30674548845dc2ede895602af9c1fb3d112c8a"
+    },
+    {
+      "page": 215,
+      "cuz": 11,
+      "file": "sayfa_215.mp3",
+      "bytes": 501740,
+      "durationMs": 62685,
+      "sha256": "79d075bf0ad9873c228d8433f337aae3af7d54ee27de52b79ebdca63634a4c94"
+    },
+    {
+      "page": 216,
+      "cuz": 11,
+      "file": "sayfa_216.mp3",
+      "bytes": 638540,
+      "durationMs": 79770,
+      "sha256": "42ff2d066e0bea1618bcd57086b0fbadc3cb0eb0365bb17ffdfed7324f55c21d"
+    },
+    {
+      "page": 217,
+      "cuz": 11,
+      "file": "sayfa_217.mp3",
+      "bytes": 576332,
+      "durationMs": 71985,
+      "sha256": "f1e279a4e18873719f6424220ace6a626283a7bb30aeecfdd4ec8e37651ba4b8"
+    },
+    {
+      "page": 218,
+      "cuz": 11,
+      "file": "sayfa_218.mp3",
+      "bytes": 585548,
+      "durationMs": 73145,
+      "sha256": "54e0c27fa9e2f6cc0e390b0986e09fdf214038723e05de85f7c88ec2175e0b6e"
+    },
+    {
+      "page": 219,
+      "cuz": 11,
+      "file": "sayfa_219.mp3",
+      "bytes": 569708,
+      "durationMs": 71200,
+      "sha256": "3990b7a5a17356bbb0789b63e58d4b62be1bc3d06294e3cdc092a3e0f819bd6b"
+    },
+    {
+      "page": 220,
+      "cuz": 11,
+      "file": "sayfa_220.mp3",
+      "bytes": 580652,
+      "durationMs": 72465,
+      "sha256": "ac70b4513e11c5057c31815ff5e6364ab6637ebc9fa4ddd5eea191859b3d6ccf"
+    },
+    {
+      "page": 221,
+      "cuz": 12,
+      "file": "sayfa_221.mp3",
+      "bytes": 627308,
+      "durationMs": 78385,
+      "sha256": "8d8d539534c72479d2a00640f0d6d2bf9fbd6a4ad924f4db2d7601f54eacdff2"
+    },
+    {
+      "page": 222,
+      "cuz": 12,
+      "file": "sayfa_222.mp3",
+      "bytes": 574892,
+      "durationMs": 71810,
+      "sha256": "db119c374ccdaba5c585ccf13d6f4b11a7bc06642df6981e38dd6e8a7b22261d"
+    },
+    {
+      "page": 223,
+      "cuz": 12,
+      "file": "sayfa_223.mp3",
+      "bytes": 589580,
+      "durationMs": 73655,
+      "sha256": "a7344c14624795f4ed5ce0f2ac44ccd4a89eca5dacfda17967cd46d30b8c9a3a"
+    },
+    {
+      "page": 224,
+      "cuz": 12,
+      "file": "sayfa_224.mp3",
+      "bytes": 597356,
+      "durationMs": 74610,
+      "sha256": "8bc5d6119e5f5e52b1efbecdea05e8c6bda8e23ea09195ed8a04d9b1f74b3bb3"
+    },
+    {
+      "page": 225,
+      "cuz": 12,
+      "file": "sayfa_225.mp3",
+      "bytes": 591884,
+      "durationMs": 73975,
+      "sha256": "0350a5a4470ef44d96341ade3c02b41ed102bab903fcc544754e1d960a8937d8"
+    },
+    {
+      "page": 226,
+      "cuz": 12,
+      "file": "sayfa_226.mp3",
+      "bytes": 561644,
+      "durationMs": 70140,
+      "sha256": "15d3f8c5d252a7e5e75fbd238a593929eeeb251977a1512e8ab5fc9088ea3cca"
+    },
+    {
+      "page": 227,
+      "cuz": 12,
+      "file": "sayfa_227.mp3",
+      "bytes": 654380,
+      "durationMs": 81765,
+      "sha256": "e344bfa393605eb5392945605577fafc3f11bddb3ef4554779dd1aff4ed4fce7"
+    },
+    {
+      "page": 228,
+      "cuz": 12,
+      "file": "sayfa_228.mp3",
+      "bytes": 558476,
+      "durationMs": 69775,
+      "sha256": "98cd20261ece92412848a8870eea5a1502c9c7ec4d19e9a51e702c150aead763"
+    },
+    {
+      "page": 229,
+      "cuz": 12,
+      "file": "sayfa_229.mp3",
+      "bytes": 618956,
+      "durationMs": 77335,
+      "sha256": "8d4343b1b46ca528ca4422704e640bddaa437869136dc58c52bd52c74bba9775"
+    },
+    {
+      "page": 230,
+      "cuz": 12,
+      "file": "sayfa_230.mp3",
+      "bytes": 513836,
+      "durationMs": 64190,
+      "sha256": "bc01033d79996fff37f314784e47156c1900e44c118452010cc75246f5bf2a71"
+    },
+    {
+      "page": 231,
+      "cuz": 12,
+      "file": "sayfa_231.mp3",
+      "bytes": 539468,
+      "durationMs": 67365,
+      "sha256": "eb70794af6b7c5e84b281474b57c0bef7e67cee45a0bd318d4d08647433a1a22"
+    },
+    {
+      "page": 232,
+      "cuz": 12,
+      "file": "sayfa_232.mp3",
+      "bytes": 578348,
+      "durationMs": 72260,
+      "sha256": "dbb40b337b9cb17a2ea0db363938d6d3a3a17896111f102c1498c69203046ce0"
+    },
+    {
+      "page": 233,
+      "cuz": 12,
+      "file": "sayfa_233.mp3",
+      "bytes": 570860,
+      "durationMs": 71320,
+      "sha256": "5e78c6764da932a76a38bd8c1f4c1329b74d064cb816ef0f01141075c4162ea8"
+    },
+    {
+      "page": 234,
+      "cuz": 12,
+      "file": "sayfa_234.mp3",
+      "bytes": 559916,
+      "durationMs": 69930,
+      "sha256": "aceb36993d006f6301bfef7d7522b966e15ed79206b2223094e4066b41aa79d2"
+    },
+    {
+      "page": 235,
+      "cuz": 12,
+      "file": "sayfa_235.mp3",
+      "bytes": 578348,
+      "durationMs": 72285,
+      "sha256": "b4e9ade971a17b91af62f58c81468735c6d42b3fbc24fcd121ff58042a3080d5"
+    },
+    {
+      "page": 236,
+      "cuz": 12,
+      "file": "sayfa_236.mp3",
+      "bytes": 578348,
+      "durationMs": 72240,
+      "sha256": "b881d9ad22811c2f2021794bcbc497339fcada544ae56745259c65341fcff8c8"
+    },
+    {
+      "page": 237,
+      "cuz": 12,
+      "file": "sayfa_237.mp3",
+      "bytes": 548684,
+      "durationMs": 68545,
+      "sha256": "cde89ac3f4324bd2e51176904a1e60b3a8839c3b3f5fff9b3ca1362ff7917e80"
+    },
+    {
+      "page": 238,
+      "cuz": 12,
+      "file": "sayfa_238.mp3",
+      "bytes": 622988,
+      "durationMs": 77810,
+      "sha256": "a69440514def84aac977e9127351b2968073f6baf51554997fcc04fda7591b16"
+    },
+    {
+      "page": 239,
+      "cuz": 12,
+      "file": "sayfa_239.mp3",
+      "bytes": 559340,
+      "durationMs": 69895,
+      "sha256": "fa65b8318bbceae4c1a9df41d75f31187ebdfef696868de0a1e4858954bdced3"
+    },
+    {
+      "page": 240,
+      "cuz": 12,
+      "file": "sayfa_240.mp3",
+      "bytes": 598796,
+      "durationMs": 74740,
+      "sha256": "93fb8c9ae85862352e3457ba368921b4799c1da5b94a8eb6da31f32f85896d4c"
+    },
+    {
+      "page": 241,
+      "cuz": 13,
+      "file": "sayfa_241.mp3",
+      "bytes": 698732,
+      "durationMs": 87310,
+      "sha256": "75f195a92997388fdd1cfe70067c24e66a9ee3eaee82a858bfbcf946212bda65"
+    },
+    {
+      "page": 242,
+      "cuz": 13,
+      "file": "sayfa_242.mp3",
+      "bytes": 646316,
+      "durationMs": 80735,
+      "sha256": "f4f6b99814eaafcad8251e7b3c69cbb541004a9e0a49e6382fd9e3cf3a150cd5"
+    },
+    {
+      "page": 243,
+      "cuz": 13,
+      "file": "sayfa_243.mp3",
+      "bytes": 671948,
+      "durationMs": 83965,
+      "sha256": "a896940a886940b61436c79fa3154ad13a2717f46c95b3d84f32991f74d35ab6"
+    },
+    {
+      "page": 244,
+      "cuz": 13,
+      "file": "sayfa_244.mp3",
+      "bytes": 717164,
+      "durationMs": 89600,
+      "sha256": "0694e00676ef941680dd0c0e0a8e2a846f658a64d8df3512a7171164d7ff63e5"
+    },
+    {
+      "page": 245,
+      "cuz": 13,
+      "file": "sayfa_245.mp3",
+      "bytes": 686636,
+      "durationMs": 85785,
+      "sha256": "d6aec5805cd578d8762a53e0e045bf4aa116650571da6947bcf829f5c8936562"
+    },
+    {
+      "page": 246,
+      "cuz": 13,
+      "file": "sayfa_246.mp3",
+      "bytes": 665036,
+      "durationMs": 83070,
+      "sha256": "cdde13845d4a7a7d29c27ae4a60a1c087a413b36eb4fe839ee15f42bc29ab7b4"
+    },
+    {
+      "page": 247,
+      "cuz": 13,
+      "file": "sayfa_247.mp3",
+      "bytes": 600236,
+      "durationMs": 75020,
+      "sha256": "cfb2c11e67dd023a6ad3021df184e1ab4ab4c06de0d1b089e0b79ce22811b860"
+    },
+    {
+      "page": 248,
+      "cuz": 13,
+      "file": "sayfa_248.mp3",
+      "bytes": 709388,
+      "durationMs": 88625,
+      "sha256": "a292e9c0104317b54b386c276910ee7fce8b9e9c152cf8eed656d4a4026e30e2"
+    },
+    {
+      "page": 249,
+      "cuz": 13,
+      "file": "sayfa_249.mp3",
+      "bytes": 664172,
+      "durationMs": 82970,
+      "sha256": "4af5536b05a4606190a6cb9223503d3d35329dd484555592b81c61560bd9f27e"
+    },
+    {
+      "page": 250,
+      "cuz": 13,
+      "file": "sayfa_250.mp3",
+      "bytes": 687500,
+      "durationMs": 85885,
+      "sha256": "415cbc99692ec884d00ed98827b584dc5b98340cab853af1a985c269310b4bd8"
+    },
+    {
+      "page": 251,
+      "cuz": 13,
+      "file": "sayfa_251.mp3",
+      "bytes": 673388,
+      "durationMs": 84155,
+      "sha256": "2198a8b8aa52bfb77453eefaa3cb0fd3b94ad0f969ffd0e22ef2623365de4e40"
+    },
+    {
+      "page": 252,
+      "cuz": 13,
+      "file": "sayfa_252.mp3",
+      "bytes": 592748,
+      "durationMs": 74040,
+      "sha256": "0864b8487cc044d1bc80fc049bc47a14316628c081df14d6049df2b44d2b64f9"
+    },
+    {
+      "page": 253,
+      "cuz": 13,
+      "file": "sayfa_253.mp3",
+      "bytes": 609740,
+      "durationMs": 76180,
+      "sha256": "39529e7b0c4cf84f4d2f192f791a94199505f508c87ce289be3a129422b688c5"
+    },
+    {
+      "page": 254,
+      "cuz": 13,
+      "file": "sayfa_254.mp3",
+      "bytes": 475244,
+      "durationMs": 59370,
+      "sha256": "a8da6f8c61ac294f594fe1a2b9325cbe13b26af82cb5b21d68756591ddc288f4"
+    },
+    {
+      "page": 255,
+      "cuz": 13,
+      "file": "sayfa_255.mp3",
+      "bytes": 501740,
+      "durationMs": 62665,
+      "sha256": "20745b924fc4818163ce103120b2a2b70a4129fad42fce9b909c24d24cf47a1a"
+    },
+    {
+      "page": 256,
+      "cuz": 13,
+      "file": "sayfa_256.mp3",
+      "bytes": 501164,
+      "durationMs": 62590,
+      "sha256": "6adc33295c19d4d7d8524871e1dae7b5cf1e9d86a3dbb3419b41938662853ca9"
+    },
+    {
+      "page": 257,
+      "cuz": 13,
+      "file": "sayfa_257.mp3",
+      "bytes": 487916,
+      "durationMs": 60955,
+      "sha256": "be30e98e46a2d86aeea5d806110e6441cde4e9b791cc962edb24e0bfb31e5f7f"
+    },
+    {
+      "page": 258,
+      "cuz": 13,
+      "file": "sayfa_258.mp3",
+      "bytes": 513836,
+      "durationMs": 64190,
+      "sha256": "2fb4478e39e7ec45403f63cb378146363bb555a3ff2366d87941c50cf2d35f0d"
+    },
+    {
+      "page": 259,
+      "cuz": 13,
+      "file": "sayfa_259.mp3",
+      "bytes": 521324,
+      "durationMs": 65140,
+      "sha256": "651067295bce85a5fa5a727aaebe42ecd53629d944479e641a5cdc1b6a31008c"
+    },
+    {
+      "page": 260,
+      "cuz": 13,
+      "file": "sayfa_260.mp3",
+      "bytes": 447020,
+      "durationMs": 55787,
+      "sha256": "1e105740adeafb80f34530fb3e6935d94a3ae07d4471a6e0381a3b9f15179255"
+    },
+    {
+      "page": 261,
+      "cuz": 14,
+      "file": "sayfa_261.mp3",
+      "bytes": 575756,
+      "durationMs": 71935,
+      "sha256": "ba63d81a80ae54db79a4695338820194a515eb26ef145609df5e44b4b4d417be"
+    },
+    {
+      "page": 262,
+      "cuz": 14,
+      "file": "sayfa_262.mp3",
+      "bytes": 623276,
+      "durationMs": 77870,
+      "sha256": "53485eef24a67f8687877b4a29f5df9c1121e7850f75cb63b10bbac4e1b7e969"
+    },
+    {
+      "page": 263,
+      "cuz": 14,
+      "file": "sayfa_263.mp3",
+      "bytes": 532844,
+      "durationMs": 66565,
+      "sha256": "2ab2c60f69ba2ba0edfa4cf2f40a5a7a46534d4504cf96ed4359b651585ef90f"
+    },
+    {
+      "page": 264,
+      "cuz": 14,
+      "file": "sayfa_264.mp3",
+      "bytes": 548396,
+      "durationMs": 68505,
+      "sha256": "8e1162004ec001af2f751ed7c84460490b5f1bf1b5410f7784f4b3c67e0a04b6"
+    },
+    {
+      "page": 265,
+      "cuz": 14,
+      "file": "sayfa_265.mp3",
+      "bytes": 545228,
+      "durationMs": 68100,
+      "sha256": "bf4a66db58939fb0a6f7987389a526b525663412757cadbc7d11963d0b56e5ea"
+    },
+    {
+      "page": 266,
+      "cuz": 14,
+      "file": "sayfa_266.mp3",
+      "bytes": 535436,
+      "durationMs": 66895,
+      "sha256": "af88df42d6b187dc09201329451522781b6f0e9154413b9bbcdfdf10ed0a86e8"
+    },
+    {
+      "page": 267,
+      "cuz": 14,
+      "file": "sayfa_267.mp3",
+      "bytes": 554156,
+      "durationMs": 69220,
+      "sha256": "f558eb843d6d0c43dacd11ebd8d74e452f5ee2d0f3795ffca5716820a6452aed"
+    },
+    {
+      "page": 268,
+      "cuz": 14,
+      "file": "sayfa_268.mp3",
+      "bytes": 603116,
+      "durationMs": 75345,
+      "sha256": "b6b24523c0614ab45d4c15d29fd9b8b23027bcc66984ed48ad9e20f2ca6b38db"
+    },
+    {
+      "page": 269,
+      "cuz": 14,
+      "file": "sayfa_269.mp3",
+      "bytes": 631340,
+      "durationMs": 78880,
+      "sha256": "39d95897ba48a37f524d28fb2a9ba898894d4cd2661486bbf26835a38d9de569"
+    },
+    {
+      "page": 270,
+      "cuz": 14,
+      "file": "sayfa_270.mp3",
+      "bytes": 573164,
+      "durationMs": 71595,
+      "sha256": "7ce218fcc7ff83f6a6ee594512776acf0e30aab4a908945493ad177368d916aa"
+    },
+    {
+      "page": 271,
+      "cuz": 14,
+      "file": "sayfa_271.mp3",
+      "bytes": 632204,
+      "durationMs": 78990,
+      "sha256": "d0bd19526bd448d46f10ed4f3e18380b4046abfa242829a4aea79345fa086da4"
+    },
+    {
+      "page": 272,
+      "cuz": 14,
+      "file": "sayfa_272.mp3",
+      "bytes": 638828,
+      "durationMs": 79810,
+      "sha256": "5d949ae1d071c2d513067383cc118c8d778b6973cb356e4c3e5b436cb6956946"
+    },
+    {
+      "page": 273,
+      "cuz": 14,
+      "file": "sayfa_273.mp3",
+      "bytes": 668780,
+      "durationMs": 83565,
+      "sha256": "82b67ac64b5542639791b1f1f1ba8937097d04980f809860ebdaaab6315c76db"
+    },
+    {
+      "page": 274,
+      "cuz": 14,
+      "file": "sayfa_274.mp3",
+      "bytes": 573740,
+      "durationMs": 71665,
+      "sha256": "fc981b10d5449755cbe0525ee413a58d6587dd74b0d194937527ed8e4f6868b4"
+    },
+    {
+      "page": 275,
+      "cuz": 14,
+      "file": "sayfa_275.mp3",
+      "bytes": 540332,
+      "durationMs": 67520,
+      "sha256": "784954ec258f106e82e37ad6e5ce09ac26cd3198245eef204129bca5c691adaa"
+    },
+    {
+      "page": 276,
+      "cuz": 14,
+      "file": "sayfa_276.mp3",
+      "bytes": 573452,
+      "durationMs": 71640,
+      "sha256": "e317879085fe7969f9e923fbab6e39b1df804004305a895432d305953446b011"
+    },
+    {
+      "page": 277,
+      "cuz": 14,
+      "file": "sayfa_277.mp3",
+      "bytes": 631628,
+      "durationMs": 78910,
+      "sha256": "f5c0411bbb6d1f8b04840ca480a9979ed6714f25ade40bda725ba5f34f3e3651"
+    },
+    {
+      "page": 278,
+      "cuz": 14,
+      "file": "sayfa_278.mp3",
+      "bytes": 564236,
+      "durationMs": 70485,
+      "sha256": "84af60fc4bc39b3a9e5149c3c66f7f3a00de93a163ef8b815fe3da32f8f8c46b"
+    },
+    {
+      "page": 279,
+      "cuz": 14,
+      "file": "sayfa_279.mp3",
+      "bytes": 663884,
+      "durationMs": 82930,
+      "sha256": "bdf5e12e594aac3009e4d744932e38b4f3d13357b157c9c65553dffe07299b43"
+    },
+    {
+      "page": 280,
+      "cuz": 14,
+      "file": "sayfa_280.mp3",
+      "bytes": 629324,
+      "durationMs": 78590,
+      "sha256": "0ed6e43e6c8a2bb833b945d68c5cf5f3ba1e4a5b24ccc78d74bb3317784afabd"
+    },
+    {
+      "page": 281,
+      "cuz": 15,
+      "file": "sayfa_281.mp3",
+      "bytes": 651212,
+      "durationMs": 81345,
+      "sha256": "83864d1d2ece04c62624195c9227053536598d539edef9abecb646a7d5842eb0"
+    },
+    {
+      "page": 282,
+      "cuz": 15,
+      "file": "sayfa_282.mp3",
+      "bytes": 785420,
+      "durationMs": 98150,
+      "sha256": "1266589e835867e9fd9124d0d9d46c725aef83058a4af2d070d9f6b24a288c5f"
+    },
+    {
+      "page": 283,
+      "cuz": 15,
+      "file": "sayfa_283.mp3",
+      "bytes": 736460,
+      "durationMs": 92025,
+      "sha256": "a88838c66555f27edaa220fba3e3f4b6cc1b4fb25aee9ac25974c9b87a8953dd"
+    },
+    {
+      "page": 284,
+      "cuz": 15,
+      "file": "sayfa_284.mp3",
+      "bytes": 761516,
+      "durationMs": 95155,
+      "sha256": "9962622ddbd4a90a4bcaeba692548609dc755876623905dc52f2c7b03fc58182"
+    },
+    {
+      "page": 285,
+      "cuz": 15,
+      "file": "sayfa_285.mp3",
+      "bytes": 778220,
+      "durationMs": 97235,
+      "sha256": "77a5ad9822367c0334ce1702a0396a6a9b164519ba519824b10560eaccd248a7"
+    },
+    {
+      "page": 286,
+      "cuz": 15,
+      "file": "sayfa_286.mp3",
+      "bytes": 742220,
+      "durationMs": 92725,
+      "sha256": "03c9b79a69bfa082756347d0c57f8fcc9885d464112b3c81965744f461c4932f"
+    },
+    {
+      "page": 287,
+      "cuz": 15,
+      "file": "sayfa_287.mp3",
+      "bytes": 695852,
+      "durationMs": 86945,
+      "sha256": "4385361379a2f8323181747ee5d9be58ec4e879eba89c04fa5669d53deedd749"
+    },
+    {
+      "page": 288,
+      "cuz": 15,
+      "file": "sayfa_288.mp3",
+      "bytes": 724364,
+      "durationMs": 90485,
+      "sha256": "00b1ec8af1e4a8507ffea041b0a9e8cc58fe6ffc98373d0bfe0689c7b295a347"
+    },
+    {
+      "page": 289,
+      "cuz": 15,
+      "file": "sayfa_289.mp3",
+      "bytes": 733868,
+      "durationMs": 91695,
+      "sha256": "7a2b91ec1a310edaaf75ae42e21cc7a3e9ec58fbfef737dce1e5026d59ed2260"
+    },
+    {
+      "page": 290,
+      "cuz": 15,
+      "file": "sayfa_290.mp3",
+      "bytes": 740780,
+      "durationMs": 92550,
+      "sha256": "f6cca4329e31fde6550625de5ffdd63c32b32f435030340396ba62653f1d37d9"
+    },
+    {
+      "page": 291,
+      "cuz": 15,
+      "file": "sayfa_291.mp3",
+      "bytes": 764396,
+      "durationMs": 95540,
+      "sha256": "a9275738ed6fcf15e97a809d25040b81527627a42277b3f622e3cd0c5b3f117a"
+    },
+    {
+      "page": 292,
+      "cuz": 15,
+      "file": "sayfa_292.mp3",
+      "bytes": 717164,
+      "durationMs": 89595,
+      "sha256": "a550213706ac2e21e42221953940610aebd6ccdf382c8cdc25505b27f53e1d6e"
+    },
+    {
+      "page": 293,
+      "cuz": 15,
+      "file": "sayfa_293.mp3",
+      "bytes": 678284,
+      "durationMs": 84740,
+      "sha256": "a0ccfc0e49323ba0a66c0fc5853f45520ba7f816f56bb56090a9314a3c2b4ce8"
+    },
+    {
+      "page": 294,
+      "cuz": 15,
+      "file": "sayfa_294.mp3",
+      "bytes": 669068,
+      "durationMs": 83595,
+      "sha256": "8b9ceb7af75fae98ed085387e8950508093a43a81bfc711f2aea8755f76a90e0"
+    },
+    {
+      "page": 295,
+      "cuz": 15,
+      "file": "sayfa_295.mp3",
+      "bytes": 677420,
+      "durationMs": 84640,
+      "sha256": "a300f44ec0c8f597e3d56c813745d5eea84901d2139a0adcff90f99034999564"
+    },
+    {
+      "page": 296,
+      "cuz": 15,
+      "file": "sayfa_296.mp3",
+      "bytes": 722924,
+      "durationMs": 90330,
+      "sha256": "75c659b721d3d06d308baf92f9781eb09ee47a35972ac30a8d82fd8e82b3408d"
+    },
+    {
+      "page": 297,
+      "cuz": 15,
+      "file": "sayfa_297.mp3",
+      "bytes": 785708,
+      "durationMs": 98155,
+      "sha256": "4ff7477824f834b1c4da24b5d2825efe7724ba82e3aad77153f15f9041fd63bd"
+    },
+    {
+      "page": 298,
+      "cuz": 15,
+      "file": "sayfa_298.mp3",
+      "bytes": 678572,
+      "durationMs": 84765,
+      "sha256": "71afbf712b8861bc417f2b2a295a8e73328279f7d243464e0e2a35c6c4e46361"
+    },
+    {
+      "page": 299,
+      "cuz": 15,
+      "file": "sayfa_299.mp3",
+      "bytes": 676844,
+      "durationMs": 84565,
+      "sha256": "725dd16f9aaf0e97690562552d91681873838741008969520af1452ceabfcccd"
+    },
+    {
+      "page": 300,
+      "cuz": 15,
+      "file": "sayfa_300.mp3",
+      "bytes": 718892,
+      "durationMs": 89795,
+      "sha256": "91b2c97b409a445ebac7ebb6d8417c9f7dd8082006ca0fc415222130fb6c2acb"
+    },
+    {
+      "page": 301,
+      "cuz": 16,
+      "file": "sayfa_301.mp3",
+      "bytes": 665900,
+      "durationMs": 83200,
+      "sha256": "41dd8581e690cb77612019e4a29bc13621d9f34b230ebf45d861bc58c598df3f"
+    },
+    {
+      "page": 302,
+      "cuz": 16,
+      "file": "sayfa_302.mp3",
+      "bytes": 682028,
+      "durationMs": 85220,
+      "sha256": "770ad7498bde1549f7afacc651349b58125367e5366f1af95922919d85e0e364"
+    },
+    {
+      "page": 303,
+      "cuz": 16,
+      "file": "sayfa_303.mp3",
+      "bytes": 704204,
+      "durationMs": 87985,
+      "sha256": "7f44f5bbeca0a8f29299f5b7ed2b44ce2a66d157cbb82c56e55c62d007bda462"
+    },
+    {
+      "page": 304,
+      "cuz": 16,
+      "file": "sayfa_304.mp3",
+      "bytes": 581516,
+      "durationMs": 72630,
+      "sha256": "747e334d86d6c5d2671940cd988b2ee0e20c2efd430b20f8a7d8bf4b76e43074"
+    },
+    {
+      "page": 305,
+      "cuz": 16,
+      "file": "sayfa_305.mp3",
+      "bytes": 643436,
+      "durationMs": 80380,
+      "sha256": "f6c2824338f7356ae76879f5144d3c4033297794e92be1fd8e2d88aed1326a7b"
+    },
+    {
+      "page": 306,
+      "cuz": 16,
+      "file": "sayfa_306.mp3",
+      "bytes": 621548,
+      "durationMs": 77650,
+      "sha256": "1e40232a1c87720e7b25b9e7db9a305aa690eb2577b52d141132a5260a4fb001"
+    },
+    {
+      "page": 307,
+      "cuz": 16,
+      "file": "sayfa_307.mp3",
+      "bytes": 675980,
+      "durationMs": 84485,
+      "sha256": "f8088865f482d10a1bb88e0edd550616dd40eb728cb780594588964fa5954c93"
+    },
+    {
+      "page": 308,
+      "cuz": 16,
+      "file": "sayfa_308.mp3",
+      "bytes": 730124,
+      "durationMs": 91195,
+      "sha256": "a401c7532c1f4a6597c6f1d76fe95b40183f5c401dc956c43274d34871db920c"
+    },
+    {
+      "page": 309,
+      "cuz": 16,
+      "file": "sayfa_309.mp3",
+      "bytes": 675116,
+      "durationMs": 84380,
+      "sha256": "2c8ead8ff894b249e4045dcdbae042912c7f5e3886b48ce561ca3f7f2c7a6144"
+    },
+    {
+      "page": 310,
+      "cuz": 16,
+      "file": "sayfa_310.mp3",
+      "bytes": 597068,
+      "durationMs": 74570,
+      "sha256": "a9f4d0a195355e6f16c93268472af6cd16c88c4a1d886e387475e6305fc1510e"
+    },
+    {
+      "page": 311,
+      "cuz": 16,
+      "file": "sayfa_311.mp3",
+      "bytes": 559916,
+      "durationMs": 69960,
+      "sha256": "f3fcdd423aa63a76fb09c2a983f8de20bb803e6a34e9dfc9ea5139a85f6ac8b9"
+    },
+    {
+      "page": 312,
+      "cuz": 16,
+      "file": "sayfa_312.mp3",
+      "bytes": 581804,
+      "durationMs": 72660,
+      "sha256": "d183f50766f84dbc4039856cf9ba9ae12c4b5df7582122dccd232d56ea159e6f"
+    },
+    {
+      "page": 313,
+      "cuz": 16,
+      "file": "sayfa_313.mp3",
+      "bytes": 599948,
+      "durationMs": 74970,
+      "sha256": "dc3f3d7b12ca2ff77278964d3df93675d97468ad4e2d0acb9f178e7adc27e415"
+    },
+    {
+      "page": 314,
+      "cuz": 16,
+      "file": "sayfa_314.mp3",
+      "bytes": 561068,
+      "durationMs": 70080,
+      "sha256": "9af967bc972c198478bc09f6e58980515a6f0d41672b48df0b5efe53e6f93c66"
+    },
+    {
+      "page": 315,
+      "cuz": 16,
+      "file": "sayfa_315.mp3",
+      "bytes": 638540,
+      "durationMs": 79795,
+      "sha256": "be3a0542abdc1e8fb683d58ec9b2e1a0424fc32f330943bd32c48dee97a6faec"
+    },
+    {
+      "page": 316,
+      "cuz": 16,
+      "file": "sayfa_316.mp3",
+      "bytes": 555308,
+      "durationMs": 69365,
+      "sha256": "b63bfeb3c9b742e41d5f4eb5ce22cf26f15fdae18829b622b417a7154e946605"
+    },
+    {
+      "page": 317,
+      "cuz": 16,
+      "file": "sayfa_317.mp3",
+      "bytes": 549260,
+      "durationMs": 68605,
+      "sha256": "69b7700ea244538654718e86890448f64d065c6205c3d8a89741815f6430ec86"
+    },
+    {
+      "page": 318,
+      "cuz": 16,
+      "file": "sayfa_318.mp3",
+      "bytes": 565964,
+      "durationMs": 70720,
+      "sha256": "cdcd7e0eddd90ca9fb12b62d24a6f1e35c1fe79612e9d69c1e5b416d19dfdba2"
+    },
+    {
+      "page": 319,
+      "cuz": 16,
+      "file": "sayfa_319.mp3",
+      "bytes": 531116,
+      "durationMs": 66360,
+      "sha256": "9cbf6a4f1d3cfc778fc0a923b6069911db7ea434f33bae67196118f3a4793d8e"
+    },
+    {
+      "page": 320,
+      "cuz": 16,
+      "file": "sayfa_320.mp3",
+      "bytes": 583532,
+      "durationMs": 72823,
+      "sha256": "915d8f701d554870611c328bc732219c4e2dc9e465ea5366b2c5b124535c5d2d"
+    },
+    {
+      "page": 321,
+      "cuz": 17,
+      "file": "sayfa_321.mp3",
+      "bytes": 548108,
+      "durationMs": 68470,
+      "sha256": "3ffc190c4b56f1cdaa5829bd57ac43f0031d9651380ea828d5535adc24a549ea"
+    },
+    {
+      "page": 322,
+      "cuz": 17,
+      "file": "sayfa_322.mp3",
+      "bytes": 593324,
+      "durationMs": 74115,
+      "sha256": "f09b889d989e4cb59ce7fc9b4aa0ec431cff38738d21b58c22ae5668e054da89"
+    },
+    {
+      "page": 323,
+      "cuz": 17,
+      "file": "sayfa_323.mp3",
+      "bytes": 597644,
+      "durationMs": 74680,
+      "sha256": "f1dc3a7586361c584c0206c309204934099bf7720ba61d8ef1ec9a42b0dfbd13"
+    },
+    {
+      "page": 324,
+      "cuz": 17,
+      "file": "sayfa_324.mp3",
+      "bytes": 500588,
+      "durationMs": 62540,
+      "sha256": "d856739bd8ced77068ed61c578c733f3cf8cbf6cfdc7455dcbce24e24c7e67b9"
+    },
+    {
+      "page": 325,
+      "cuz": 17,
+      "file": "sayfa_325.mp3",
+      "bytes": 569708,
+      "durationMs": 71150,
+      "sha256": "761a05c85331b70ea975ccd739d5c1edfd1c91c1e2a35f5da64c57a2771696c7"
+    },
+    {
+      "page": 326,
+      "cuz": 17,
+      "file": "sayfa_326.mp3",
+      "bytes": 564236,
+      "durationMs": 70485,
+      "sha256": "3bf4d24c8c2eb39d367473bf9af3033321eacb26ea78b7bab478513c903fe582"
+    },
+    {
+      "page": 327,
+      "cuz": 17,
+      "file": "sayfa_327.mp3",
+      "bytes": 574028,
+      "durationMs": 71735,
+      "sha256": "3c86f060acbe0af26e1a08cb5407c36ba55b4adfaef4f1ebee3c352fd1ad31ec"
+    },
+    {
+      "page": 328,
+      "cuz": 17,
+      "file": "sayfa_328.mp3",
+      "bytes": 552428,
+      "durationMs": 69015,
+      "sha256": "ff55fc957b60ebccd52ca7ee10f3348e6628c9b5f8cce99782be95ec0bb92afb"
+    },
+    {
+      "page": 329,
+      "cuz": 17,
+      "file": "sayfa_329.mp3",
+      "bytes": 524204,
+      "durationMs": 65465,
+      "sha256": "22d9392da44621f8fc0f7ca2dad1bd525782698e92e79a2a94638d62661e7c11"
+    },
+    {
+      "page": 330,
+      "cuz": 17,
+      "file": "sayfa_330.mp3",
+      "bytes": 506060,
+      "durationMs": 63210,
+      "sha256": "63b97738d2e98173d93cf1a9332163bb6eb65976dc86cfe1891429a1255a7d57"
+    },
+    {
+      "page": 331,
+      "cuz": 17,
+      "file": "sayfa_331.mp3",
+      "bytes": 602540,
+      "durationMs": 75290,
+      "sha256": "2b22b08b3e50d765dcff8efa601187fbc340f3dedb8449143d31f26c97ecc702"
+    },
+    {
+      "page": 332,
+      "cuz": 17,
+      "file": "sayfa_332.mp3",
+      "bytes": 666476,
+      "durationMs": 83260,
+      "sha256": "5188415237016aeb169033d0a9467fbbeec99a82dba83f689b60e9622ad3cfdb"
+    },
+    {
+      "page": 333,
+      "cuz": 17,
+      "file": "sayfa_333.mp3",
+      "bytes": 604268,
+      "durationMs": 75500,
+      "sha256": "04037502f36bd07c59aa33bae571190b05d0a9a92de1742d20fb94b93d8275ce"
+    },
+    {
+      "page": 334,
+      "cuz": 17,
+      "file": "sayfa_334.mp3",
+      "bytes": 564812,
+      "durationMs": 70550,
+      "sha256": "f7ae444b5abf9e041011622eded3e466493b1c131b05922c7dfb437954cb15c1"
+    },
+    {
+      "page": 335,
+      "cuz": 17,
+      "file": "sayfa_335.mp3",
+      "bytes": 664460,
+      "durationMs": 83035,
+      "sha256": "a5809cb64c9fc099171d80e5659df48238ea4865a44ee17d9bbb1fe26023a6ff"
+    },
+    {
+      "page": 336,
+      "cuz": 17,
+      "file": "sayfa_336.mp3",
+      "bytes": 622412,
+      "durationMs": 77765,
+      "sha256": "b4366f1c52546e61f504972506808893ad7999e3951882c3af3debabfce1c9c1"
+    },
+    {
+      "page": 337,
+      "cuz": 17,
+      "file": "sayfa_337.mp3",
+      "bytes": 617804,
+      "durationMs": 77175,
+      "sha256": "9f0a976f0c3e12a265ae7bc345d07ae3bd9ec15c6f44ef9cc39b322aff5a36a6"
+    },
+    {
+      "page": 338,
+      "cuz": 17,
+      "file": "sayfa_338.mp3",
+      "bytes": 564524,
+      "durationMs": 70510,
+      "sha256": "1e91f30aa978b4209140138ae619a761b1e567f611fb382dbc3adc5355708489"
+    },
+    {
+      "page": 339,
+      "cuz": 17,
+      "file": "sayfa_339.mp3",
+      "bytes": 590444,
+      "durationMs": 73765,
+      "sha256": "d38a272a79126de237c10a93bf0e84266098d35dca5fc6e92d7641a5c1c2a631"
+    },
+    {
+      "page": 340,
+      "cuz": 17,
+      "file": "sayfa_340.mp3",
+      "bytes": 579212,
+      "durationMs": 72304,
+      "sha256": "a91d84d3689777451638472359d44c8f3c286e59573fbc60d2bd746e5780c326"
+    },
+    {
+      "page": 341,
+      "cuz": 18,
+      "file": "sayfa_341.mp3",
+      "bytes": 639404,
+      "durationMs": 79880,
+      "sha256": "6f01cb3bf14f69b7f161232da84e4506f94c4e7a7644d5db1d5c41c92014b554"
+    },
+    {
+      "page": 342,
+      "cuz": 18,
+      "file": "sayfa_342.mp3",
+      "bytes": 735884,
+      "durationMs": 91950,
+      "sha256": "77786152199fdf92c8ba5a50f2e2c6bc5a356bc7dde26b4ac4c4b669bfb3101f"
+    },
+    {
+      "page": 343,
+      "cuz": 18,
+      "file": "sayfa_343.mp3",
+      "bytes": 739052,
+      "durationMs": 92335,
+      "sha256": "01c61bb9d1e08149b9d05932ff3d85d02d3c8f69e4134348e9385303f86b5ff1"
+    },
+    {
+      "page": 344,
+      "cuz": 18,
+      "file": "sayfa_344.mp3",
+      "bytes": 705356,
+      "durationMs": 88120,
+      "sha256": "9f356a7385ac575158be5960468202cd8c6caa78745a94a7be79e47c48d936a3"
+    },
+    {
+      "page": 345,
+      "cuz": 18,
+      "file": "sayfa_345.mp3",
+      "bytes": 640556,
+      "durationMs": 80040,
+      "sha256": "d34393ab8eeedcc30c952e4bf20c98e2feb2bda6e55a76b2f3a1d6097336d389"
+    },
+    {
+      "page": 346,
+      "cuz": 18,
+      "file": "sayfa_346.mp3",
+      "bytes": 547532,
+      "durationMs": 68415,
+      "sha256": "5649a3cc625d3815e7970a9fbf8bf024a86c66f84593f80f47d5a59a9740cb1d"
+    },
+    {
+      "page": 347,
+      "cuz": 18,
+      "file": "sayfa_347.mp3",
+      "bytes": 567692,
+      "durationMs": 70890,
+      "sha256": "07c04e1b4e66065d5e2f1a443c85c2a2f838a30824eb8ce4d19e2dddf9c12346"
+    },
+    {
+      "page": 348,
+      "cuz": 18,
+      "file": "sayfa_348.mp3",
+      "bytes": 574604,
+      "durationMs": 71785,
+      "sha256": "ca8e93084cfbdcf7a5fd53391efd840ed1c858ac679bb6ba314b610b12bcddd0"
+    },
+    {
+      "page": 349,
+      "cuz": 18,
+      "file": "sayfa_349.mp3",
+      "bytes": 597356,
+      "durationMs": 74630,
+      "sha256": "aeec7d5081222c6faeed9a1577640b0235fef93e91d2e5793273fc2259dbee30"
+    },
+    {
+      "page": 350,
+      "cuz": 18,
+      "file": "sayfa_350.mp3",
+      "bytes": 608012,
+      "durationMs": 75975,
+      "sha256": "c1147d5fb20898e5cded4af7bd2d076031b83c9873e9513a67759bb6ac33c9c0"
+    },
+    {
+      "page": 351,
+      "cuz": 18,
+      "file": "sayfa_351.mp3",
+      "bytes": 607724,
+      "durationMs": 75925,
+      "sha256": "592bd1f980b5f36f6f934991eaf55b7b2f6f134901b11fff14f4c015778c0a58"
+    },
+    {
+      "page": 352,
+      "cuz": 18,
+      "file": "sayfa_352.mp3",
+      "bytes": 648332,
+      "durationMs": 80990,
+      "sha256": "342fa4337aa5f1516908c167641a39d0dbb9c53b6f32c0dc8b28f6889957fe4b"
+    },
+    {
+      "page": 353,
+      "cuz": 18,
+      "file": "sayfa_353.mp3",
+      "bytes": 685196,
+      "durationMs": 85615,
+      "sha256": "cc4baf3ddfb07a1887bc00e77c38845ebaeacd0182289ec886af17a51e33075d"
+    },
+    {
+      "page": 354,
+      "cuz": 18,
+      "file": "sayfa_354.mp3",
+      "bytes": 675404,
+      "durationMs": 84365,
+      "sha256": "12c4e2c84af3d312a8629b46b2659ed132b10a88d4dbd57f05d160a518b8c0bf"
+    },
+    {
+      "page": 355,
+      "cuz": 18,
+      "file": "sayfa_355.mp3",
+      "bytes": 624428,
+      "durationMs": 78030,
+      "sha256": "e019770113aae2e5a50216166996398e5211792f51c11592a19fd77d91cf7b79"
+    },
+    {
+      "page": 356,
+      "cuz": 18,
+      "file": "sayfa_356.mp3",
+      "bytes": 518444,
+      "durationMs": 64760,
+      "sha256": "f09c671f08c23d4ef49a727ebfd5827d6394a5e5589e03151a9a33529b837b3f"
+    },
+    {
+      "page": 357,
+      "cuz": 18,
+      "file": "sayfa_357.mp3",
+      "bytes": 502604,
+      "durationMs": 62805,
+      "sha256": "74230bdac2c958ecc0a1cde5047d480df74e3312f42ff679fa0db84508391369"
+    },
+    {
+      "page": 358,
+      "cuz": 18,
+      "file": "sayfa_358.mp3",
+      "bytes": 489932,
+      "durationMs": 61190,
+      "sha256": "2d2cc24be4838d70f550db314af1fef5440cecdb79f18eaab666b4aa5854d73a"
+    },
+    {
+      "page": 359,
+      "cuz": 18,
+      "file": "sayfa_359.mp3",
+      "bytes": 519020,
+      "durationMs": 64835,
+      "sha256": "cb5b09d6e1138a9987ad071262798c503d6d33f7878e09eab41162822068d34a"
+    },
+    {
+      "page": 360,
+      "cuz": 18,
+      "file": "sayfa_360.mp3",
+      "bytes": 540620,
+      "durationMs": 67492,
+      "sha256": "fc8c767ce17972dc555d79568a179cc69c6d00e80d5431841757819e8ee8b9e9"
+    },
+    {
+      "page": 361,
+      "cuz": 19,
+      "file": "sayfa_361.mp3",
+      "bytes": 610892,
+      "durationMs": 76310,
+      "sha256": "13533720308352cb3be3541061ef1719c4af85ae863ecd039b86cde3f0e165d7"
+    },
+    {
+      "page": 362,
+      "cuz": 19,
+      "file": "sayfa_362.mp3",
+      "bytes": 505772,
+      "durationMs": 63180,
+      "sha256": "2835eaaeba6be2bc21d38c8060aa8cc97213c22ef31fea519064737c93898172"
+    },
+    {
+      "page": 363,
+      "cuz": 19,
+      "file": "sayfa_363.mp3",
+      "bytes": 535724,
+      "durationMs": 66950,
+      "sha256": "657642229266f9c59cc8a84969eebeab41bf1444250c5aee229dc11668bd9ddc"
+    },
+    {
+      "page": 364,
+      "cuz": 19,
+      "file": "sayfa_364.mp3",
+      "bytes": 500588,
+      "durationMs": 62505,
+      "sha256": "503cf0e3d92080f770ec99f911b0d1c886e9de7d6fbc68629241c5ea20c2a4ce"
+    },
+    {
+      "page": 365,
+      "cuz": 19,
+      "file": "sayfa_365.mp3",
+      "bytes": 444716,
+      "durationMs": 55555,
+      "sha256": "90ebb0507e5b819f7d37183f0baff3d2f8d676f9fefff6d33847313445443608"
+    },
+    {
+      "page": 366,
+      "cuz": 19,
+      "file": "sayfa_366.mp3",
+      "bytes": 537164,
+      "durationMs": 67095,
+      "sha256": "8488dcddc7ce1a060a37003fc24c5e48f44ae9076635421a48d8462792a52b47"
+    },
+    {
+      "page": 367,
+      "cuz": 19,
+      "file": "sayfa_367.mp3",
+      "bytes": 518732,
+      "durationMs": 64815,
+      "sha256": "6417dbd8f3e5ce172f8bd78439ec5e6e98a4dc6a6772cf9ddeba95085ae72df9"
+    },
+    {
+      "page": 368,
+      "cuz": 19,
+      "file": "sayfa_368.mp3",
+      "bytes": 568268,
+      "durationMs": 71005,
+      "sha256": "4e5188a94df96df0a984c37c938abd095b2618c50cc7a073ee435f151c365f03"
+    },
+    {
+      "page": 369,
+      "cuz": 19,
+      "file": "sayfa_369.mp3",
+      "bytes": 499724,
+      "durationMs": 62425,
+      "sha256": "95299942330819af337e082034bc0dcc8ecd0389da952660f52489523181c8a9"
+    },
+    {
+      "page": 370,
+      "cuz": 19,
+      "file": "sayfa_370.mp3",
+      "bytes": 565964,
+      "durationMs": 70695,
+      "sha256": "03749ae6bfd27c4b5f295cb4d13e2b0de0a7f14449eb3c6510e64e5d85a61a24"
+    },
+    {
+      "page": 371,
+      "cuz": 19,
+      "file": "sayfa_371.mp3",
+      "bytes": 524780,
+      "durationMs": 65565,
+      "sha256": "6cbd195cc0fb31250a82faf656e3289e32a039172cf3bc5ee19a8fbf1852fc84"
+    },
+    {
+      "page": 372,
+      "cuz": 19,
+      "file": "sayfa_372.mp3",
+      "bytes": 532268,
+      "durationMs": 66490,
+      "sha256": "2be4d55de9f466c3317b484906f88f3faed9943de752df6ca2dfb0c8e40d761d"
+    },
+    {
+      "page": 373,
+      "cuz": 19,
+      "file": "sayfa_373.mp3",
+      "bytes": 556172,
+      "durationMs": 69470,
+      "sha256": "19f3617c4c44861e4ea900c8beb2a3e3def1aaa9823a1490a31a58a9c032bf46"
+    },
+    {
+      "page": 374,
+      "cuz": 19,
+      "file": "sayfa_374.mp3",
+      "bytes": 555308,
+      "durationMs": 69370,
+      "sha256": "b6c904794f7042b2fc7b32e135d1ee07838dc4a7da90c4c71260cbd61b25f0bf"
+    },
+    {
+      "page": 375,
+      "cuz": 19,
+      "file": "sayfa_375.mp3",
+      "bytes": 510956,
+      "durationMs": 63820,
+      "sha256": "937357e1f937ab861d3f9a435697d1405f3ef44dda051a6e3cc69b017e628b7c"
+    },
+    {
+      "page": 376,
+      "cuz": 19,
+      "file": "sayfa_376.mp3",
+      "bytes": 620396,
+      "durationMs": 77520,
+      "sha256": "7575ace31704d71492ce216e7945fcdf456c0c46cf3e969acacb58917c6e0566"
+    },
+    {
+      "page": 377,
+      "cuz": 19,
+      "file": "sayfa_377.mp3",
+      "bytes": 586988,
+      "durationMs": 73330,
+      "sha256": "457539a3c05d2ca65b95bce09a282b75cf72d4f5f9e4a5ada028df1b03e2df3b"
+    },
+    {
+      "page": 378,
+      "cuz": 19,
+      "file": "sayfa_378.mp3",
+      "bytes": 643436,
+      "durationMs": 80385,
+      "sha256": "c8638c066df0debd19e5ab6455846ef998e60970ab46506e73d015a3eb5da412"
+    },
+    {
+      "page": 379,
+      "cuz": 19,
+      "file": "sayfa_379.mp3",
+      "bytes": 868364,
+      "durationMs": 108490,
+      "sha256": "583bd96b224abc3e8417cee1e17c82a78a1fbedb25d2718ab6affd1edc085cc4"
+    },
+    {
+      "page": 380,
+      "cuz": 19,
+      "file": "sayfa_380.mp3",
+      "bytes": 697004,
+      "durationMs": 87041,
+      "sha256": "834273e591253fa85be132130b5408a3c28f3583b523eadc2a0398c02361e41a"
+    },
+    {
+      "page": 381,
+      "cuz": 20,
+      "file": "sayfa_381.mp3",
+      "bytes": 648908,
+      "durationMs": 81090,
+      "sha256": "b3cf1cc4de1decf76075cc760306f5a778eb36f0f0c21e5a88610b9a5353d89a"
+    },
+    {
+      "page": 382,
+      "cuz": 20,
+      "file": "sayfa_382.mp3",
+      "bytes": 584108,
+      "durationMs": 72955,
+      "sha256": "00f1ab1d7c2de1a8f97b22b4b9c0eea6cb4cfb4459a0e3036af8ede88acdec18"
+    },
+    {
+      "page": 383,
+      "cuz": 20,
+      "file": "sayfa_383.mp3",
+      "bytes": 583532,
+      "durationMs": 72885,
+      "sha256": "3c690b81dbd7461e560089dfcb3849cb53e628889fa40b43bb267818ac322a50"
+    },
+    {
+      "page": 384,
+      "cuz": 20,
+      "file": "sayfa_384.mp3",
+      "bytes": 518156,
+      "durationMs": 64730,
+      "sha256": "ed3e17e82ec63ba8e30b843444dff6905b1111abb7023e7bb8dbf62652c396dd"
+    },
+    {
+      "page": 385,
+      "cuz": 20,
+      "file": "sayfa_385.mp3",
+      "bytes": 500300,
+      "durationMs": 62510,
+      "sha256": "f76f058d382f41f21043a7918d034f9d16b149de2803862410833e775e310abe"
+    },
+    {
+      "page": 386,
+      "cuz": 20,
+      "file": "sayfa_386.mp3",
+      "bytes": 567692,
+      "durationMs": 70930,
+      "sha256": "424a11d6f77f30d4d882a64b634bcef031d5f155f85acefda1135f572123bd7d"
+    },
+    {
+      "page": 387,
+      "cuz": 20,
+      "file": "sayfa_387.mp3",
+      "bytes": 527372,
+      "durationMs": 65865,
+      "sha256": "7673a7c529c443d8dad066deea0827b493e80a635da9b1b89268ecb4fc8df949"
+    },
+    {
+      "page": 388,
+      "cuz": 20,
+      "file": "sayfa_388.mp3",
+      "bytes": 515276,
+      "durationMs": 64370,
+      "sha256": "184f04514d58e0127324382901be7c607d12fdd57cc69a66b6cff3daff19c4b0"
+    },
+    {
+      "page": 389,
+      "cuz": 20,
+      "file": "sayfa_389.mp3",
+      "bytes": 503756,
+      "durationMs": 62940,
+      "sha256": "4408a736b6da3cfcc53511a44377ee919a473b7efcc13635c01aeef696fb9b7a"
+    },
+    {
+      "page": 390,
+      "cuz": 20,
+      "file": "sayfa_390.mp3",
+      "bytes": 540620,
+      "durationMs": 67515,
+      "sha256": "68ff81aa5d6a475e562d833739288763bc84b779828b09a2a22bd62c63392eba"
+    },
+    {
+      "page": 391,
+      "cuz": 20,
+      "file": "sayfa_391.mp3",
+      "bytes": 608876,
+      "durationMs": 76070,
+      "sha256": "c469cccf6ba2b0581bcd05521db2e6a4cf03034b509fbea41d86531bf6f6f0a3"
+    },
+    {
+      "page": 392,
+      "cuz": 20,
+      "file": "sayfa_392.mp3",
+      "bytes": 627884,
+      "durationMs": 78465,
+      "sha256": "9ee77c74adde10e690f31eb31a5a20d0948853de115c30a1fd0514b38e26ba30"
+    },
+    {
+      "page": 393,
+      "cuz": 20,
+      "file": "sayfa_393.mp3",
+      "bytes": 627020,
+      "durationMs": 78310,
+      "sha256": "0dceb97fceefaddf57c2d3b5637b601fbd2fdb6b4a3432cd7ff2f400ab7a722e"
+    },
+    {
+      "page": 394,
+      "cuz": 20,
+      "file": "sayfa_394.mp3",
+      "bytes": 639116,
+      "durationMs": 79855,
+      "sha256": "be629fea08a35e0b8a3afc6fc8c3c4fad42d90cfc975b528ee32f9fe350df44a"
+    },
+    {
+      "page": 395,
+      "cuz": 20,
+      "file": "sayfa_395.mp3",
+      "bytes": 607148,
+      "durationMs": 75860,
+      "sha256": "f8a8dae25612848ac800eb22287a29d40307c05c75ebc0927059d9263100f380"
+    },
+    {
+      "page": 396,
+      "cuz": 20,
+      "file": "sayfa_396.mp3",
+      "bytes": 615212,
+      "durationMs": 76855,
+      "sha256": "55d05b7ebfb772dac669f8a68715211845a4fa2d9d2371fe955486650e60ad8b"
+    },
+    {
+      "page": 397,
+      "cuz": 20,
+      "file": "sayfa_397.mp3",
+      "bytes": 579500,
+      "durationMs": 72415,
+      "sha256": "a7d80eac3d28750964d4756ff88918ee9f27f73745372c9506e781d238633536"
+    },
+    {
+      "page": 398,
+      "cuz": 20,
+      "file": "sayfa_398.mp3",
+      "bytes": 561932,
+      "durationMs": 70190,
+      "sha256": "9db9ff5c09ffba1feeaf9f80d4545fa695caa1ef237fab9656275d29b0565871"
+    },
+    {
+      "page": 399,
+      "cuz": 20,
+      "file": "sayfa_399.mp3",
+      "bytes": 536876,
+      "durationMs": 67045,
+      "sha256": "e499c3dece5e64adc31de7dc3ea381362acee4a66e83024b70458418fb35396c"
+    },
+    {
+      "page": 400,
+      "cuz": 20,
+      "file": "sayfa_400.mp3",
+      "bytes": 569996,
+      "durationMs": 71166,
+      "sha256": "29088a662c9042bb9704962530d48402d64c72749f437ce8feb083a0c9019200"
+    },
+    {
+      "page": 401,
+      "cuz": 21,
+      "file": "sayfa_401.mp3",
+      "bytes": 628172,
+      "durationMs": 78485,
+      "sha256": "2e751fd3671dc501efa3e9b331c98ca7e60e8939280f053dc6e971286b3f274a"
+    },
+    {
+      "page": 402,
+      "cuz": 21,
+      "file": "sayfa_402.mp3",
+      "bytes": 628748,
+      "durationMs": 78540,
+      "sha256": "1a923f4810e0c13bf5a173ce7c3fc808f0eb2a8e1b92f4f7157fbb295b912e78"
+    },
+    {
+      "page": 403,
+      "cuz": 21,
+      "file": "sayfa_403.mp3",
+      "bytes": 529676,
+      "durationMs": 66190,
+      "sha256": "d2a89ce8e1424eafa1f59e8cbfaf174d15b2c9abedf6ea83cf3486157d969466"
+    },
+    {
+      "page": 404,
+      "cuz": 21,
+      "file": "sayfa_404.mp3",
+      "bytes": 608876,
+      "durationMs": 76040,
+      "sha256": "8ca11adbe3cc6b5c71c8aab7b460fea0c8ade322378d45fc3e90b94313d9f606"
+    },
+    {
+      "page": 405,
+      "cuz": 21,
+      "file": "sayfa_405.mp3",
+      "bytes": 593036,
+      "durationMs": 74115,
+      "sha256": "0af694b881f00bef2f70b5b6dbcccad5543a0c85bcfc49c0153bfb4c15f44a4a"
+    },
+    {
+      "page": 406,
+      "cuz": 21,
+      "file": "sayfa_406.mp3",
+      "bytes": 588428,
+      "durationMs": 73510,
+      "sha256": "17acdcbb63d152b29c6e9bf58238f96c24f9148f315bd790e699a8c01d2bf090"
+    },
+    {
+      "page": 407,
+      "cuz": 21,
+      "file": "sayfa_407.mp3",
+      "bytes": 648620,
+      "durationMs": 81030,
+      "sha256": "efd522503ffe7bcbcb537cfea4bb60298a299851a07715ac66f5cd03a0d11f84"
+    },
+    {
+      "page": 408,
+      "cuz": 21,
+      "file": "sayfa_408.mp3",
+      "bytes": 665324,
+      "durationMs": 83125,
+      "sha256": "0fbd6eb7b9494a1fb3b90cbebf22645ae734aa8e42a6035003771b9cbef9000d"
+    },
+    {
+      "page": 409,
+      "cuz": 21,
+      "file": "sayfa_409.mp3",
+      "bytes": 598220,
+      "durationMs": 74715,
+      "sha256": "c71ee40731b53f42e169d48c9b384589b026382742b88b564787a4cd43067628"
+    },
+    {
+      "page": 410,
+      "cuz": 21,
+      "file": "sayfa_410.mp3",
+      "bytes": 554732,
+      "durationMs": 69305,
+      "sha256": "d2ba16ac106f19e66ed4e45bc67c9502642892f01e113935d6ffb8807e4f98ed"
+    },
+    {
+      "page": 411,
+      "cuz": 21,
+      "file": "sayfa_411.mp3",
+      "bytes": 625868,
+      "durationMs": 78195,
+      "sha256": "adbca5ab270b0da60b62539aeb67ca07a186873b95491ea9f2f24d858b82cf33"
+    },
+    {
+      "page": 412,
+      "cuz": 21,
+      "file": "sayfa_412.mp3",
+      "bytes": 616364,
+      "durationMs": 77005,
+      "sha256": "8d45cd46e057ed767b0d83e0b4bcb614bf179376ad9a348a9b4bac05576fdd8c"
+    },
+    {
+      "page": 413,
+      "cuz": 21,
+      "file": "sayfa_413.mp3",
+      "bytes": 599372,
+      "durationMs": 74875,
+      "sha256": "42970a0c34cf38c541f50a0dec11cc3c4b071c84dd8a5626a5153368a8863516"
+    },
+    {
+      "page": 414,
+      "cuz": 21,
+      "file": "sayfa_414.mp3",
+      "bytes": 596204,
+      "durationMs": 74480,
+      "sha256": "24f34a8a53e0217f454bc9df5e06fa8edc9443da712785cb55236f4a130fc1ba"
+    },
+    {
+      "page": 415,
+      "cuz": 21,
+      "file": "sayfa_415.mp3",
+      "bytes": 579788,
+      "durationMs": 72460,
+      "sha256": "4d70efc0c651961d62471884d9b9dff33a2d2a8d315edc57add0f3807710b3d6"
+    },
+    {
+      "page": 416,
+      "cuz": 21,
+      "file": "sayfa_416.mp3",
+      "bytes": 554156,
+      "durationMs": 69210,
+      "sha256": "2b5cf2a8c8cd69f1e283ec8de25f36b07f83c22805c64fafd7ea2109f00e1c9a"
+    },
+    {
+      "page": 417,
+      "cuz": 21,
+      "file": "sayfa_417.mp3",
+      "bytes": 576044,
+      "durationMs": 71965,
+      "sha256": "82f0f2e76c84ed63d5c956de93eeaafb742cebdf362b1e486034c4aa12d94dd5"
+    },
+    {
+      "page": 418,
+      "cuz": 21,
+      "file": "sayfa_418.mp3",
+      "bytes": 637964,
+      "durationMs": 79690,
+      "sha256": "09904e5a87b0bad325cefb4ef0c8db08f40d06449631c4caca2479dedc971fcb"
+    },
+    {
+      "page": 419,
+      "cuz": 21,
+      "file": "sayfa_419.mp3",
+      "bytes": 625292,
+      "durationMs": 78125,
+      "sha256": "e82ca9d4f8b4456aec5fd096c0a057f718c18b5d2d93174d367e861f75a5417a"
+    },
+    {
+      "page": 420,
+      "cuz": 21,
+      "file": "sayfa_420.mp3",
+      "bytes": 696428,
+      "durationMs": 86956,
+      "sha256": "909b651346df89e2862ec62c7ea433fb840effe4108c7f29cba31c96fae5ef79"
+    },
+    {
+      "page": 421,
+      "cuz": 22,
+      "file": "sayfa_421.mp3",
+      "bytes": 644876,
+      "durationMs": 80555,
+      "sha256": "616de09eded72676bc49d9f70b8bd68648c50dfc66f3fbbd05bad5a0a6596af9"
+    },
+    {
+      "page": 422,
+      "cuz": 22,
+      "file": "sayfa_422.mp3",
+      "bytes": 638252,
+      "durationMs": 79755,
+      "sha256": "02e8574ed31a80bf566c37def953bc743914a62f9fe29a3f84f6819b8101505f"
+    },
+    {
+      "page": 423,
+      "cuz": 22,
+      "file": "sayfa_423.mp3",
+      "bytes": 624428,
+      "durationMs": 78000,
+      "sha256": "d3a24118f306f14269b24218eac6a6dcc47b4d2008be9b361d5c18fd95960f9d"
+    },
+    {
+      "page": 424,
+      "cuz": 22,
+      "file": "sayfa_424.mp3",
+      "bytes": 563372,
+      "durationMs": 70395,
+      "sha256": "e5268cd0e215fdd341f3ededa79b295b189a4ad79a022f96e7d44390cc130474"
+    },
+    {
+      "page": 425,
+      "cuz": 22,
+      "file": "sayfa_425.mp3",
+      "bytes": 567404,
+      "durationMs": 70880,
+      "sha256": "f5f8ff916738b74189f02a5a7fd11dcb4dfdfda0db308439e1ce42ba1685642a"
+    },
+    {
+      "page": 426,
+      "cuz": 22,
+      "file": "sayfa_426.mp3",
+      "bytes": 585836,
+      "durationMs": 73175,
+      "sha256": "614b34a9a5ccf188fc48d14c774bd4e97d301c952de9b459eb74c103c3c6295d"
+    },
+    {
+      "page": 427,
+      "cuz": 22,
+      "file": "sayfa_427.mp3",
+      "bytes": 475532,
+      "durationMs": 59430,
+      "sha256": "2f5d3e14e5a4e96dcc9c1d5562e5aa1b70a4ba4dd58107b5b7bd0423449809f8"
+    },
+    {
+      "page": 428,
+      "cuz": 22,
+      "file": "sayfa_428.mp3",
+      "bytes": 604844,
+      "durationMs": 75555,
+      "sha256": "259a5cc05e9f25d0666b32401d5d57853999cbb609676187a2dd0f731b3e3260"
+    },
+    {
+      "page": 429,
+      "cuz": 22,
+      "file": "sayfa_429.mp3",
+      "bytes": 605996,
+      "durationMs": 75690,
+      "sha256": "768dc53d85792fea8c021bea999d213f5888c62fc4704678493f1484eff4af9e"
+    },
+    {
+      "page": 430,
+      "cuz": 22,
+      "file": "sayfa_430.mp3",
+      "bytes": 553292,
+      "durationMs": 69130,
+      "sha256": "256c49efed05c1fd373042e89cf8684e2e657a0bdc0eb94dfebd1e93cca18135"
+    },
+    {
+      "page": 431,
+      "cuz": 22,
+      "file": "sayfa_431.mp3",
+      "bytes": 574892,
+      "durationMs": 71820,
+      "sha256": "ab41c0544815ab6979b95f8aba970e8feec15b7456b4600ee40853ad44e96a7c"
+    },
+    {
+      "page": 432,
+      "cuz": 22,
+      "file": "sayfa_432.mp3",
+      "bytes": 610316,
+      "durationMs": 76255,
+      "sha256": "4709a336c17eaa277294ab5f7d6f1d8039ea25a9cccd85f7fd1106446d908621"
+    },
+    {
+      "page": 433,
+      "cuz": 22,
+      "file": "sayfa_433.mp3",
+      "bytes": 557900,
+      "durationMs": 69675,
+      "sha256": "8079be4e975dd79b292715f91a5ca5f99e19f45ebd08a4beb8986c23ae660155"
+    },
+    {
+      "page": 434,
+      "cuz": 22,
+      "file": "sayfa_434.mp3",
+      "bytes": 682316,
+      "durationMs": 85265,
+      "sha256": "f67d0fa1b17305870e91515288a81a51b66c5f5011b3736cd2df31886803f412"
+    },
+    {
+      "page": 435,
+      "cuz": 22,
+      "file": "sayfa_435.mp3",
+      "bytes": 584972,
+      "durationMs": 73080,
+      "sha256": "e3ad609920f807684d149bdda327ec46e329205dc2564f2abffef61f26c82b24"
+    },
+    {
+      "page": 436,
+      "cuz": 22,
+      "file": "sayfa_436.mp3",
+      "bytes": 591596,
+      "durationMs": 73905,
+      "sha256": "7fa813ca8bd347c3afa0e6e51cbf6709fd0b19531a37cefc6f2275d3032f07e8"
+    },
+    {
+      "page": 437,
+      "cuz": 22,
+      "file": "sayfa_437.mp3",
+      "bytes": 568268,
+      "durationMs": 70985,
+      "sha256": "8240be2127dcf9c232e3368e23936be0c6e6c9f51ac19f1b7dc406d7b66173ad"
+    },
+    {
+      "page": 438,
+      "cuz": 22,
+      "file": "sayfa_438.mp3",
+      "bytes": 638540,
+      "durationMs": 79765,
+      "sha256": "85f88b8635f9303b89ebb5ffd4d1ff7bda362ba897a3c20a6862afaf843db64c"
+    },
+    {
+      "page": 439,
+      "cuz": 22,
+      "file": "sayfa_439.mp3",
+      "bytes": 523628,
+      "durationMs": 65420,
+      "sha256": "1f78a2f054e35d2007507a6f2f9d0a71d31ae2e5835f8e6823b5884063c10414"
+    },
+    {
+      "page": 440,
+      "cuz": 22,
+      "file": "sayfa_440.mp3",
+      "bytes": 578924,
+      "durationMs": 72287,
+      "sha256": "af2cedf485e7bdd8900cc405e4350441b5b97ddf02b800a4f533550585be4610"
+    },
+    {
+      "page": 441,
+      "cuz": 23,
+      "file": "sayfa_441.mp3",
+      "bytes": 623564,
+      "durationMs": 77895,
+      "sha256": "a0b12fc5d43fcec44fd72e0f7db583d77e87a8908be60b3e3a76d45d27cd16f6"
+    },
+    {
+      "page": 442,
+      "cuz": 23,
+      "file": "sayfa_442.mp3",
+      "bytes": 593612,
+      "durationMs": 74155,
+      "sha256": "e4d05a54695a4dd224acb78c4895cae5612d2fb834b1a0cfb7a4076225cc36e9"
+    },
+    {
+      "page": 443,
+      "cuz": 23,
+      "file": "sayfa_443.mp3",
+      "bytes": 556748,
+      "durationMs": 69565,
+      "sha256": "a216d69940ea14ba54b0339c41e59b11e23f33b1d1471fcab1d5ab2ab7b0eaa5"
+    },
+    {
+      "page": 444,
+      "cuz": 23,
+      "file": "sayfa_444.mp3",
+      "bytes": 550700,
+      "durationMs": 68815,
+      "sha256": "48adb1ad8ce4d8ed49769df84b967c412573a7321625b94e3464b6793d8d1e59"
+    },
+    {
+      "page": 445,
+      "cuz": 23,
+      "file": "sayfa_445.mp3",
+      "bytes": 595052,
+      "durationMs": 74325,
+      "sha256": "44ba4a35752bb379b508574f5e5cd0c3e799f158d31ba0435f502f99279b0502"
+    },
+    {
+      "page": 446,
+      "cuz": 23,
+      "file": "sayfa_446.mp3",
+      "bytes": 573452,
+      "durationMs": 71635,
+      "sha256": "3ea2ef5235c241e7019edd38ffa850f57c1542a1f3677892378945ceaa697ed8"
+    },
+    {
+      "page": 447,
+      "cuz": 23,
+      "file": "sayfa_447.mp3",
+      "bytes": 525356,
+      "durationMs": 65635,
+      "sha256": "aedf6e36062474fa04a4cdb796131ace470eee222148e3d2e5e39487f7c24c20"
+    },
+    {
+      "page": 448,
+      "cuz": 23,
+      "file": "sayfa_448.mp3",
+      "bytes": 559052,
+      "durationMs": 69820,
+      "sha256": "cc232e97b626499404566bdae22f59ce17b9b1bb1afb81ce0b2cbc99536fe436"
+    },
+    {
+      "page": 449,
+      "cuz": 23,
+      "file": "sayfa_449.mp3",
+      "bytes": 500300,
+      "durationMs": 62520,
+      "sha256": "597bfefe67e17346f020b957cbd1bb5c8ee2b6b7c180a0e9a8e9e2d4e303ec24"
+    },
+    {
+      "page": 450,
+      "cuz": 23,
+      "file": "sayfa_450.mp3",
+      "bytes": 509228,
+      "durationMs": 63605,
+      "sha256": "8a74dfa89cb079ae9517634abab03a6b85bcfe70342cd25587780236b33557fb"
+    },
+    {
+      "page": 451,
+      "cuz": 23,
+      "file": "sayfa_451.mp3",
+      "bytes": 523052,
+      "durationMs": 65330,
+      "sha256": "1e36fab1019927bc691956c10dc575716c2d68f230c2938562fe4f7ab4e7ecd3"
+    },
+    {
+      "page": 452,
+      "cuz": 23,
+      "file": "sayfa_452.mp3",
+      "bytes": 599372,
+      "durationMs": 74875,
+      "sha256": "aa63e18fa5e93b74ff098f2af7adf3cf9f4a35b0492baaf1822af423da42e944"
+    },
+    {
+      "page": 453,
+      "cuz": 23,
+      "file": "sayfa_453.mp3",
+      "bytes": 643148,
+      "durationMs": 80375,
+      "sha256": "5fbcc7b463a3fa2c4ef15d3106420de2beea5de0e018f6be5bb5fa5221b286fd"
+    },
+    {
+      "page": 454,
+      "cuz": 23,
+      "file": "sayfa_454.mp3",
+      "bytes": 636524,
+      "durationMs": 79515,
+      "sha256": "f4b281eabcffe10c6907c960aac0f31cf694cc7d68ff7bebc51f68ddef13f6ba"
+    },
+    {
+      "page": 455,
+      "cuz": 23,
+      "file": "sayfa_455.mp3",
+      "bytes": 546668,
+      "durationMs": 68300,
+      "sha256": "0219bae1c515c3a5d219445b88387c85097259c176d1cca8ad1eeca017ff69f1"
+    },
+    {
+      "page": 456,
+      "cuz": 23,
+      "file": "sayfa_456.mp3",
+      "bytes": 555884,
+      "durationMs": 69445,
+      "sha256": "ccd6993deace6717e0e902d966b243fd37da2952f7f295d252c859a8ea28f725"
+    },
+    {
+      "page": 457,
+      "cuz": 23,
+      "file": "sayfa_457.mp3",
+      "bytes": 495116,
+      "durationMs": 61855,
+      "sha256": "2695662389b9ad11c0c1ad782f2e7de60cd8c859214590f828e79cae7773be56"
+    },
+    {
+      "page": 458,
+      "cuz": 23,
+      "file": "sayfa_458.mp3",
+      "bytes": 630188,
+      "durationMs": 78725,
+      "sha256": "ae23249650a722d169c41e808e06ef7ce52bd4b452f89ecd3937c6a385c97efd"
+    },
+    {
+      "page": 459,
+      "cuz": 23,
+      "file": "sayfa_459.mp3",
+      "bytes": 639692,
+      "durationMs": 79895,
+      "sha256": "94363da4cd496080823b2cb215952d2bb4969c4c5751dfea7e76ad7e7421a8f4"
+    },
+    {
+      "page": 460,
+      "cuz": 23,
+      "file": "sayfa_460.mp3",
+      "bytes": 614636,
+      "durationMs": 76754,
+      "sha256": "65b0c39499c072a1b22c21b563fa0b8a71efedb5cd31f632b76984cf33c57a66"
+    },
+    {
+      "page": 461,
+      "cuz": 24,
+      "file": "sayfa_461.mp3",
+      "bytes": 489356,
+      "durationMs": 61120,
+      "sha256": "523a87cdb22dbb4410ab0995fcc2a3de22cd6ad0fcb83afa02f4dd3336bcaf87"
+    },
+    {
+      "page": 462,
+      "cuz": 24,
+      "file": "sayfa_462.mp3",
+      "bytes": 444140,
+      "durationMs": 55475,
+      "sha256": "6e7f73a7215a65e232a09965513e38a21ee377d4fbf63223016494edc2d8121f"
+    },
+    {
+      "page": 463,
+      "cuz": 24,
+      "file": "sayfa_463.mp3",
+      "bytes": 475532,
+      "durationMs": 59420,
+      "sha256": "8edca2966681c43744caee77c62915625ede44a587c9e266cf1ce537b7cc863c"
+    },
+    {
+      "page": 464,
+      "cuz": 24,
+      "file": "sayfa_464.mp3",
+      "bytes": 460268,
+      "durationMs": 57490,
+      "sha256": "37391407917517fa5559a72aac3320df5305096292aaa8faf74457497544cf61"
+    },
+    {
+      "page": 465,
+      "cuz": 24,
+      "file": "sayfa_465.mp3",
+      "bytes": 498860,
+      "durationMs": 62320,
+      "sha256": "7284c5a50f7836076057b684359ea379dd833a3d83d65b6d09d8c4d1b0eed046"
+    },
+    {
+      "page": 466,
+      "cuz": 24,
+      "file": "sayfa_466.mp3",
+      "bytes": 430028,
+      "durationMs": 53710,
+      "sha256": "8761d599c34e76c74b0e0a016cdc18430804ee634cf6cd8743479f08cd605914"
+    },
+    {
+      "page": 467,
+      "cuz": 24,
+      "file": "sayfa_467.mp3",
+      "bytes": 454796,
+      "durationMs": 56815,
+      "sha256": "f6fbe5dcd26d91bb767ce7addb96878501c1e90b1a79133da0960cce036659e6"
+    },
+    {
+      "page": 468,
+      "cuz": 24,
+      "file": "sayfa_468.mp3",
+      "bytes": 453356,
+      "durationMs": 56625,
+      "sha256": "81a41a53134c1ee7bb9022ca4bd4dcf2b63ce5ccc8e21b862d4abcf4acb013db"
+    },
+    {
+      "page": 469,
+      "cuz": 24,
+      "file": "sayfa_469.mp3",
+      "bytes": 485324,
+      "durationMs": 60600,
+      "sha256": "08f0d4bc0ae41477a1d02301a1f2fd61ad191f30955f5e11f702ecc81c490220"
+    },
+    {
+      "page": 470,
+      "cuz": 24,
+      "file": "sayfa_470.mp3",
+      "bytes": 464588,
+      "durationMs": 58040,
+      "sha256": "9fbd062f19c0d0f069626b68609a14d6e427aac0dc1473cdafaf1cacf2ce8d42"
+    },
+    {
+      "page": 471,
+      "cuz": 24,
+      "file": "sayfa_471.mp3",
+      "bytes": 457100,
+      "durationMs": 57115,
+      "sha256": "e178adb8120165966befad29e60f0cccf48b6ad15765fa07ee9d41be16dd40aa"
+    },
+    {
+      "page": 472,
+      "cuz": 24,
+      "file": "sayfa_472.mp3",
+      "bytes": 398924,
+      "durationMs": 49800,
+      "sha256": "f85e2d8482433e364ff70950ecaa3a45bbaab01f97d46ee95d18e687b98232b3"
+    },
+    {
+      "page": 473,
+      "cuz": 24,
+      "file": "sayfa_473.mp3",
+      "bytes": 425996,
+      "durationMs": 53215,
+      "sha256": "9ddc52532c62657a580b809f1cf7e3eba47d7595178d9ff231404210300f88df"
+    },
+    {
+      "page": 474,
+      "cuz": 24,
+      "file": "sayfa_474.mp3",
+      "bytes": 462860,
+      "durationMs": 57805,
+      "sha256": "e000899ec4dc86e77545060495e6e8f83d46285d44526c2dc84585ef3d975d2d"
+    },
+    {
+      "page": 475,
+      "cuz": 24,
+      "file": "sayfa_475.mp3",
+      "bytes": 419372,
+      "durationMs": 52385,
+      "sha256": "e4d4bb799180d56cc89e7e5712cb92b4c28ffde62281230db42011991048a457"
+    },
+    {
+      "page": 476,
+      "cuz": 24,
+      "file": "sayfa_476.mp3",
+      "bytes": 432908,
+      "durationMs": 54070,
+      "sha256": "0a56d2a4272e6970517908cbe58126515ac05b95d4236a533667a7fe99d16feb"
+    },
+    {
+      "page": 477,
+      "cuz": 24,
+      "file": "sayfa_477.mp3",
+      "bytes": 479276,
+      "durationMs": 59890,
+      "sha256": "b2169b2a04fe742739d0e96f5bfec96ff340f6c592a072b34561e2445440e184"
+    },
+    {
+      "page": 478,
+      "cuz": 24,
+      "file": "sayfa_478.mp3",
+      "bytes": 490220,
+      "durationMs": 61205,
+      "sha256": "4f9559df5ccc532ff739a57b9ddc78e82a5a1d4d7fbe31f01106f8320c1fc4ba"
+    },
+    {
+      "page": 479,
+      "cuz": 24,
+      "file": "sayfa_479.mp3",
+      "bytes": 437804,
+      "durationMs": 54685,
+      "sha256": "4f664926b4e2a2adf999cce5b66f6c4a06017e18bf8aa204dad113cbb3936c3e"
+    },
+    {
+      "page": 480,
+      "cuz": 24,
+      "file": "sayfa_480.mp3",
+      "bytes": 498284,
+      "durationMs": 62210,
+      "sha256": "8f5218b021ac77dbf361ccd1d22b127ecdf124a569d9aee69948705abffe0ea2"
+    },
+    {
+      "page": 481,
+      "cuz": 25,
+      "file": "sayfa_481.mp3",
+      "bytes": 765260,
+      "durationMs": 95610,
+      "sha256": "786945db712ad93eb4d90cfe7282d80e2d73b49e2172e0fad525fa31be89f520"
+    },
+    {
+      "page": 482,
+      "cuz": 25,
+      "file": "sayfa_482.mp3",
+      "bytes": 674828,
+      "durationMs": 84330,
+      "sha256": "492fc43713f05c4d8bf1207ff776c844fd9ee54578edfb7f27bf26a3697b6b97"
+    },
+    {
+      "page": 483,
+      "cuz": 25,
+      "file": "sayfa_483.mp3",
+      "bytes": 657548,
+      "durationMs": 82135,
+      "sha256": "6357b87451b61e3c871b2f8ae673e227de76cbbfac49f503167abc5c2ff78115"
+    },
+    {
+      "page": 484,
+      "cuz": 25,
+      "file": "sayfa_484.mp3",
+      "bytes": 586700,
+      "durationMs": 73305,
+      "sha256": "83d95f5e5e17ee43fe2ad150bad908b709c0208458f3037d483e545ed2229600"
+    },
+    {
+      "page": 485,
+      "cuz": 25,
+      "file": "sayfa_485.mp3",
+      "bytes": 687500,
+      "durationMs": 85910,
+      "sha256": "19c35b609c42fd9ba2a953dc46d1fdd7385fdb7d47a6330beb9ea0c598e3c967"
+    },
+    {
+      "page": 486,
+      "cuz": 25,
+      "file": "sayfa_486.mp3",
+      "bytes": 724076,
+      "durationMs": 90460,
+      "sha256": "8817ffc8cc3e32b028dd05c08880a1fade64dfc017a23362df545b639a7b0e97"
+    },
+    {
+      "page": 487,
+      "cuz": 25,
+      "file": "sayfa_487.mp3",
+      "bytes": 688364,
+      "durationMs": 85985,
+      "sha256": "7ee8253d068d93b2bea1a20870f6b399b27be186d684a78a05c87eb41bc7923b"
+    },
+    {
+      "page": 488,
+      "cuz": 25,
+      "file": "sayfa_488.mp3",
+      "bytes": 570572,
+      "durationMs": 71285,
+      "sha256": "7478559f176065f69c9c39dbea94f4d146117630c0fb06447a1de9e0ff310e8f"
+    },
+    {
+      "page": 489,
+      "cuz": 25,
+      "file": "sayfa_489.mp3",
+      "bytes": 654092,
+      "durationMs": 81720,
+      "sha256": "ef107f63cc153d9b8d0280b96a268dd9e5bf6d66d8cab48f562fb90467eb2d7f"
+    },
+    {
+      "page": 490,
+      "cuz": 25,
+      "file": "sayfa_490.mp3",
+      "bytes": 709388,
+      "durationMs": 88635,
+      "sha256": "2af83aeb5b38bac501fce5e2a8695ecb6fc5380a3e262004e13c1d64ad1ae03a"
+    },
+    {
+      "page": 491,
+      "cuz": 25,
+      "file": "sayfa_491.mp3",
+      "bytes": 638540,
+      "durationMs": 79790,
+      "sha256": "7a6d232e18687aa560acd22d10c50cedb27642ce27b68c64206ae2d5c7661d8c"
+    },
+    {
+      "page": 492,
+      "cuz": 25,
+      "file": "sayfa_492.mp3",
+      "bytes": 624428,
+      "durationMs": 77990,
+      "sha256": "3e4bb88761363858dffa447dd4f5640bfbfa9b3fc73474ed40b598d41d990ba3"
+    },
+    {
+      "page": 493,
+      "cuz": 25,
+      "file": "sayfa_493.mp3",
+      "bytes": 623564,
+      "durationMs": 77920,
+      "sha256": "407fab048637a15a99c7226a0b6369e4c63f4810f224843982fb105401c2905d"
+    },
+    {
+      "page": 494,
+      "cuz": 25,
+      "file": "sayfa_494.mp3",
+      "bytes": 643436,
+      "durationMs": 80385,
+      "sha256": "fc815bff21cb8521348bab51f5f1dafbe9dea9c553c2de9f1c9ee52e192b4222"
+    },
+    {
+      "page": 495,
+      "cuz": 25,
+      "file": "sayfa_495.mp3",
+      "bytes": 582380,
+      "durationMs": 72760,
+      "sha256": "29327630e7eb5268484ffd9aff487c8bff092fafe8c70eb07ef5701277d9823e"
+    },
+    {
+      "page": 496,
+      "cuz": 25,
+      "file": "sayfa_496.mp3",
+      "bytes": 658412,
+      "durationMs": 82265,
+      "sha256": "8755445ead0028b071f249031981e3b6c5e82055c7483dbed6c1d324b35fa5f0"
+    },
+    {
+      "page": 497,
+      "cuz": 25,
+      "file": "sayfa_497.mp3",
+      "bytes": 500876,
+      "durationMs": 62545,
+      "sha256": "c1192ace7f5784494a6fb7ef9d29400239fe36e64ab21f3fd05c6988bd2e43fe"
+    },
+    {
+      "page": 498,
+      "cuz": 25,
+      "file": "sayfa_498.mp3",
+      "bytes": 709100,
+      "durationMs": 88600,
+      "sha256": "061ea95b46c5164d4e91a7a8c0d1cdb07514019ada04aa48eea7b893614a1d03"
+    },
+    {
+      "page": 499,
+      "cuz": 25,
+      "file": "sayfa_499.mp3",
+      "bytes": 653804,
+      "durationMs": 81705,
+      "sha256": "c7d43ad14b8c7e0bd0aac19873e0255fc22a36e084d0172eae8074f9c189a232"
+    },
+    {
+      "page": 500,
+      "cuz": 25,
+      "file": "sayfa_500.mp3",
+      "bytes": 750572,
+      "durationMs": 93695,
+      "sha256": "d08d2dc1c1ac962576645db134c05f7b3b6f04dd97e1d0fe5536bd3495cf867e"
+    },
+    {
+      "page": 501,
+      "cuz": 26,
+      "file": "sayfa_501.mp3",
+      "bytes": 666476,
+      "durationMs": 83270,
+      "sha256": "ed7df79b23f6a3a7fb011be61929412d2cd01fcb2387db3491b5020f26fb0670"
+    },
+    {
+      "page": 502,
+      "cuz": 26,
+      "file": "sayfa_502.mp3",
+      "bytes": 697292,
+      "durationMs": 87135,
+      "sha256": "b1788051b69c3892d19e4ab78e1a4b5bdf42b9618c5b986702c3116ac494b68b"
+    },
+    {
+      "page": 503,
+      "cuz": 26,
+      "file": "sayfa_503.mp3",
+      "bytes": 689804,
+      "durationMs": 86165,
+      "sha256": "347c6ac2cbae4f8e1ef1c45c759be90c4cf8b18c817f85966e818be985c6d5ba"
+    },
+    {
+      "page": 504,
+      "cuz": 26,
+      "file": "sayfa_504.mp3",
+      "bytes": 670508,
+      "durationMs": 83785,
+      "sha256": "5c989f4ae838324106a1f991b56f0cb33e72bd5661a0842ea47f77dcccf066ee"
+    },
+    {
+      "page": 505,
+      "cuz": 26,
+      "file": "sayfa_505.mp3",
+      "bytes": 634508,
+      "durationMs": 79275,
+      "sha256": "da511e3a101c842e2d0a5c2be641ba8c75bc16ac5f702a96fbd9d1e18e6031a9"
+    },
+    {
+      "page": 506,
+      "cuz": 26,
+      "file": "sayfa_506.mp3",
+      "bytes": 744524,
+      "durationMs": 93000,
+      "sha256": "57259a2c8fe11f8d8203270661ec106993c2ce78f7f269b4ea9428622673a436"
+    },
+    {
+      "page": 507,
+      "cuz": 26,
+      "file": "sayfa_507.mp3",
+      "bytes": 777644,
+      "durationMs": 97170,
+      "sha256": "f9fc99ae9534b5bd3d0ef1fe2b69ce10f6c6ef09fa24ed3245a14a4212c666f4"
+    },
+    {
+      "page": 508,
+      "cuz": 26,
+      "file": "sayfa_508.mp3",
+      "bytes": 641132,
+      "durationMs": 80100,
+      "sha256": "49a947b8aaae13606b20297739152277325cb79cfdf70f4120f3daca90f09317"
+    },
+    {
+      "page": 509,
+      "cuz": 26,
+      "file": "sayfa_509.mp3",
+      "bytes": 677132,
+      "durationMs": 84590,
+      "sha256": "5f291e59d2d14f0b0d140dd865be455b760b5da8ff171b5c8e3401444896de2b"
+    },
+    {
+      "page": 510,
+      "cuz": 26,
+      "file": "sayfa_510.mp3",
+      "bytes": 618956,
+      "durationMs": 77355,
+      "sha256": "b35e938178c14f4c07909e3324ce4147a52d8f2c86ddf1776e0eb61f67e73e4f"
+    },
+    {
+      "page": 511,
+      "cuz": 26,
+      "file": "sayfa_511.mp3",
+      "bytes": 677132,
+      "durationMs": 84590,
+      "sha256": "6c60816da24a90a493da51622241906b14334c4a0910d214c70730a88c4816f8"
+    },
+    {
+      "page": 512,
+      "cuz": 26,
+      "file": "sayfa_512.mp3",
+      "bytes": 663020,
+      "durationMs": 82830,
+      "sha256": "e54d5485b7107e4b3176ad8375dc82c0299544f010e5a4accb3ee5c87abb2049"
+    },
+    {
+      "page": 513,
+      "cuz": 26,
+      "file": "sayfa_513.mp3",
+      "bytes": 593612,
+      "durationMs": 74175,
+      "sha256": "565c0f6317c030f35aa5539de60953ee0f6b00e57321e474651cd189ffe80e0f"
+    },
+    {
+      "page": 514,
+      "cuz": 26,
+      "file": "sayfa_514.mp3",
+      "bytes": 627020,
+      "durationMs": 78320,
+      "sha256": "ec72b641c10d42967349875c024653a92773ad029f54e30051faae62706b8466"
+    },
+    {
+      "page": 515,
+      "cuz": 26,
+      "file": "sayfa_515.mp3",
+      "bytes": 696140,
+      "durationMs": 86990,
+      "sha256": "fe8c53609bb08044a7da5d979f63456480387f2591bd2879264e6bb9d2ab1758"
+    },
+    {
+      "page": 516,
+      "cuz": 26,
+      "file": "sayfa_516.mp3",
+      "bytes": 653804,
+      "durationMs": 81675,
+      "sha256": "f28a84db3894633249b323965055b8606a01d4f62df85696a858fa6c50d86d8d"
+    },
+    {
+      "page": 517,
+      "cuz": 26,
+      "file": "sayfa_517.mp3",
+      "bytes": 614924,
+      "durationMs": 76815,
+      "sha256": "ce25fa815a4bd8773534af3ef7508a96483ad482592ba8ac7a99d67b18590123"
+    },
+    {
+      "page": 518,
+      "cuz": 26,
+      "file": "sayfa_518.mp3",
+      "bytes": 700172,
+      "durationMs": 87505,
+      "sha256": "ae90f2129281fec8524ecf370ca72c7524caad17376b8dda1c637699a5427b65"
+    },
+    {
+      "page": 519,
+      "cuz": 26,
+      "file": "sayfa_519.mp3",
+      "bytes": 551564,
+      "durationMs": 68870,
+      "sha256": "e6612a88228515629db260e63e31273b10e258e8a5c024288bc761ffc0f46734"
+    },
+    {
+      "page": 520,
+      "cuz": 26,
+      "file": "sayfa_520.mp3",
+      "bytes": 652076,
+      "durationMs": 81413,
+      "sha256": "209d9bcf28b14b97366cb90bcb809df79ae791acd43476e29cfe89333317ba99"
+    },
+    {
+      "page": 521,
+      "cuz": 27,
+      "file": "sayfa_521.mp3",
+      "bytes": 741932,
+      "durationMs": 92700,
+      "sha256": "00918e607295cf8c0a051b819c77abc2d867afb7ae27e2106bd3e7ae8157e3e7"
+    },
+    {
+      "page": 522,
+      "cuz": 27,
+      "file": "sayfa_522.mp3",
+      "bytes": 510956,
+      "durationMs": 63835,
+      "sha256": "91b6f852760f40759643b76c0c55e2800af78844f6db97020c5b7c0d4b37cf94"
+    },
+    {
+      "page": 523,
+      "cuz": 27,
+      "file": "sayfa_523.mp3",
+      "bytes": 643724,
+      "durationMs": 80430,
+      "sha256": "52958e6e8862a738382cb4a8744eea9c3895ac2eedd6de91fca1a0968dc1998e"
+    },
+    {
+      "page": 524,
+      "cuz": 27,
+      "file": "sayfa_524.mp3",
+      "bytes": 572588,
+      "durationMs": 71535,
+      "sha256": "c0987c3c2648188ace380aa75d410eb4f0dd9c65eaab0ba355a2e926d9a1665e"
+    },
+    {
+      "page": 525,
+      "cuz": 27,
+      "file": "sayfa_525.mp3",
+      "bytes": 638828,
+      "durationMs": 79790,
+      "sha256": "4d1b5677f2c9c2217041df01a84269a727de41493019777281dabbe22f4c671d"
+    },
+    {
+      "page": 526,
+      "cuz": 27,
+      "file": "sayfa_526.mp3",
+      "bytes": 663596,
+      "durationMs": 82925,
+      "sha256": "23c67818967bb2a04ef93d6304652d9daa333566cdc3afb753393825b3cfd71b"
+    },
+    {
+      "page": 527,
+      "cuz": 27,
+      "file": "sayfa_527.mp3",
+      "bytes": 532844,
+      "durationMs": 66555,
+      "sha256": "a4466e9fe938bef020a5ee51f4e57eec4ebd8de858b7ee451f6fdd931ca9913d"
+    },
+    {
+      "page": 528,
+      "cuz": 27,
+      "file": "sayfa_528.mp3",
+      "bytes": 663020,
+      "durationMs": 82850,
+      "sha256": "7f0a588ce386aad4cec89fd444a3ee6207f761f2d7444efe7b226d41cf1a61f1"
+    },
+    {
+      "page": 529,
+      "cuz": 27,
+      "file": "sayfa_529.mp3",
+      "bytes": 618092,
+      "durationMs": 77205,
+      "sha256": "9f1a992ed8c6c8788ad1188507befabe14dcbd049400d910c4365c3276f5ad1f"
+    },
+    {
+      "page": 530,
+      "cuz": 27,
+      "file": "sayfa_530.mp3",
+      "bytes": 475532,
+      "durationMs": 59410,
+      "sha256": "199cc4ffc1378689e5a803343ae58b8daf160917e471de86de54d2433316a805"
+    },
+    {
+      "page": 531,
+      "cuz": 27,
+      "file": "sayfa_531.mp3",
+      "bytes": 618380,
+      "durationMs": 77235,
+      "sha256": "28ef2da7c226ee8479cdb71fbc53b11fe3c40e58791c07cf8fe2e8970ac2cc73"
+    },
+    {
+      "page": 532,
+      "cuz": 27,
+      "file": "sayfa_532.mp3",
+      "bytes": 614060,
+      "durationMs": 76725,
+      "sha256": "bf5213f8ad922a3ad3dc34daa95ca5ceffd9cd65933d1252118cf64424ddd775"
+    },
+    {
+      "page": 533,
+      "cuz": 27,
+      "file": "sayfa_533.mp3",
+      "bytes": 563660,
+      "durationMs": 70400,
+      "sha256": "cb3e037fddfd89147cd7e448a4137336c29b5e2706ad8a4f562c0220cbc5a1fc"
+    },
+    {
+      "page": 534,
+      "cuz": 27,
+      "file": "sayfa_534.mp3",
+      "bytes": 637964,
+      "durationMs": 79735,
+      "sha256": "7cdc37f45bd741ab741650dc7a76f8b39b9404e679fbd9ec8d976f41819a5cf2"
+    },
+    {
+      "page": 535,
+      "cuz": 27,
+      "file": "sayfa_535.mp3",
+      "bytes": 593900,
+      "durationMs": 74195,
+      "sha256": "3e4175745a62fccc347adbf311cc4b4926cbcb75dd631c4308a1b21918e40995"
+    },
+    {
+      "page": 536,
+      "cuz": 27,
+      "file": "sayfa_536.mp3",
+      "bytes": 522188,
+      "durationMs": 65220,
+      "sha256": "52d480da8476522cf682f938c429b8f4688b0a0cb5450944422718c9a99f2461"
+    },
+    {
+      "page": 537,
+      "cuz": 27,
+      "file": "sayfa_537.mp3",
+      "bytes": 597068,
+      "durationMs": 74590,
+      "sha256": "14291ff072f2feb06465a2574623870ae188695b348778e02d0031e3f72beb11"
+    },
+    {
+      "page": 538,
+      "cuz": 27,
+      "file": "sayfa_538.mp3",
+      "bytes": 601676,
+      "durationMs": 75185,
+      "sha256": "973199e5db08c6905e44291a4a50d72c9f34e4871d76823266e771df7e024599"
+    },
+    {
+      "page": 539,
+      "cuz": 27,
+      "file": "sayfa_539.mp3",
+      "bytes": 577196,
+      "durationMs": 72100,
+      "sha256": "ef6022f87b75bed062285b5a28fab8afb520928eb6fcf0acb0464b5795d34f71"
+    },
+    {
+      "page": 540,
+      "cuz": 27,
+      "file": "sayfa_540.mp3",
+      "bytes": 604268,
+      "durationMs": 75412,
+      "sha256": "ce50ff681c854bd3571b44700116fe1077934d23b1ace298ae3e8ba790ea977c"
+    },
+    {
+      "page": 541,
+      "cuz": 28,
+      "file": "sayfa_541.mp3",
+      "bytes": 537164,
+      "durationMs": 67090,
+      "sha256": "bfc31a3d46f0c368b7180a957f6f8b57d89b44b8adbe629fbe0556a1c90ad500"
+    },
+    {
+      "page": 542,
+      "cuz": 28,
+      "file": "sayfa_542.mp3",
+      "bytes": 545516,
+      "durationMs": 68150,
+      "sha256": "7a624a22fdbdc6e8beac623ca2f119c07223a01d0722950c209544ec2a532ef7"
+    },
+    {
+      "page": 543,
+      "cuz": 28,
+      "file": "sayfa_543.mp3",
+      "bytes": 554156,
+      "durationMs": 69225,
+      "sha256": "9a4471445bc4038fe3393cfeca460e62167a40124fc7dc5fad04c5769db7dbca"
+    },
+    {
+      "page": 544,
+      "cuz": 28,
+      "file": "sayfa_544.mp3",
+      "bytes": 449900,
+      "durationMs": 56195,
+      "sha256": "8ba462a1f467ae9b82ed0e423e9e74c90fabb93d487a782e7f9ba063c4e04140"
+    },
+    {
+      "page": 545,
+      "cuz": 28,
+      "file": "sayfa_545.mp3",
+      "bytes": 527084,
+      "durationMs": 65870,
+      "sha256": "9538ac8441e954fe4e6d0c7542046c1b93d3b301736aa3ffe0dcbdae3a548c6a"
+    },
+    {
+      "page": 546,
+      "cuz": 28,
+      "file": "sayfa_546.mp3",
+      "bytes": 489644,
+      "durationMs": 61165,
+      "sha256": "7c6df7e2a1056084c9e40df5565d1388230d0b2bca101ad3a33f30b2a0391e17"
+    },
+    {
+      "page": 547,
+      "cuz": 28,
+      "file": "sayfa_547.mp3",
+      "bytes": 454796,
+      "durationMs": 56790,
+      "sha256": "e31c61f6c1c42392fb06f07557bda6853ca7b7c05bf7169dd5c0aa61c6b30d89"
+    },
+    {
+      "page": 548,
+      "cuz": 28,
+      "file": "sayfa_548.mp3",
+      "bytes": 579500,
+      "durationMs": 72400,
+      "sha256": "d118732d9a00b4fb330182498e6b29c7eba350f3e6d742a4eaf8653467c13507"
+    },
+    {
+      "page": 549,
+      "cuz": 28,
+      "file": "sayfa_549.mp3",
+      "bytes": 604268,
+      "durationMs": 75495,
+      "sha256": "35aa4f5377ba65c73d2bb79cb8beb916db4a1c9a49b563b49795d997f0ce5872"
+    },
+    {
+      "page": 550,
+      "cuz": 28,
+      "file": "sayfa_550.mp3",
+      "bytes": 461996,
+      "durationMs": 57720,
+      "sha256": "0b9e45bb80d190c95d18207ad325f6ffeb05fef2fa9a5678e300e8cf9d4698ee"
+    },
+    {
+      "page": 551,
+      "cuz": 28,
+      "file": "sayfa_551.mp3",
+      "bytes": 632780,
+      "durationMs": 79035,
+      "sha256": "00ff4d64eeef2ddba40f5d20f5ecd170c783d217ef192835f2a6898081e69898"
+    },
+    {
+      "page": 552,
+      "cuz": 28,
+      "file": "sayfa_552.mp3",
+      "bytes": 485036,
+      "durationMs": 60605,
+      "sha256": "b920be3af843dc6beff1a572b8e810a1b3831cadb7caafe07595ab23565e57c7"
+    },
+    {
+      "page": 553,
+      "cuz": 28,
+      "file": "sayfa_553.mp3",
+      "bytes": 514988,
+      "durationMs": 64330,
+      "sha256": "b0ad6b122577f53bef1119d3b1130002da0541bae04be995d25acde6c338afb2"
+    },
+    {
+      "page": 554,
+      "cuz": 28,
+      "file": "sayfa_554.mp3",
+      "bytes": 482732,
+      "durationMs": 60295,
+      "sha256": "0c20b6ab31771a5eb81aa56bac3b25f6e2e1bf5a73f65730626ec731b0470fa9"
+    },
+    {
+      "page": 555,
+      "cuz": 28,
+      "file": "sayfa_555.mp3",
+      "bytes": 541484,
+      "durationMs": 67650,
+      "sha256": "e867aed53832a1aa062356f39e57a5e2a0e86212c531e22b3ce3c8d7078dd486"
+    },
+    {
+      "page": 556,
+      "cuz": 28,
+      "file": "sayfa_556.mp3",
+      "bytes": 418508,
+      "durationMs": 52260,
+      "sha256": "768d78f8793a0875045ae11e73e4b6e8b72d58ac9116c9f99b32812a84bb6163"
+    },
+    {
+      "page": 557,
+      "cuz": 28,
+      "file": "sayfa_557.mp3",
+      "bytes": 551276,
+      "durationMs": 68885,
+      "sha256": "6731f5a613e5b17fd522bbff02aa7faf8b35adfeee2ff9fb68e6673e9e99128c"
+    },
+    {
+      "page": 558,
+      "cuz": 28,
+      "file": "sayfa_558.mp3",
+      "bytes": 643436,
+      "durationMs": 80375,
+      "sha256": "b1e06846075fa25f2d17cc4ea23de55217ac62d8a5cc9ce766d568ac91a969aa"
+    },
+    {
+      "page": 559,
+      "cuz": 28,
+      "file": "sayfa_559.mp3",
+      "bytes": 571724,
+      "durationMs": 71440,
+      "sha256": "a0d62e2a492032554b399a008b9b8240d2dfdc855ee1305212c006b2fc3de136"
+    },
+    {
+      "page": 560,
+      "cuz": 28,
+      "file": "sayfa_560.mp3",
+      "bytes": 513260,
+      "durationMs": 64040,
+      "sha256": "fd3d529e134dc9c441ca56c6fd0788ee8ce69c7d3b107d0246d7224154456563"
+    },
+    {
+      "page": 561,
+      "cuz": 29,
+      "file": "sayfa_561.mp3",
+      "bytes": 830636,
+      "durationMs": 103775,
+      "sha256": "a5387203cb23097ed7c5aa9ca5acb12f6e1a3629e9876313a3eeed08803bd15b"
+    },
+    {
+      "page": 562,
+      "cuz": 29,
+      "file": "sayfa_562.mp3",
+      "bytes": 796652,
+      "durationMs": 99540,
+      "sha256": "bd4da58be15f8f38a38631230bea389b7f891ba7b8678692db0fdba84efd642a"
+    },
+    {
+      "page": 563,
+      "cuz": 29,
+      "file": "sayfa_563.mp3",
+      "bytes": 644588,
+      "durationMs": 80535,
+      "sha256": "269e960ed4713dd25be07032730ad6929fd2b5e34b4487e02b13ff04e5a31c2b"
+    },
+    {
+      "page": 564,
+      "cuz": 29,
+      "file": "sayfa_564.mp3",
+      "bytes": 753452,
+      "durationMs": 94155,
+      "sha256": "40fae2988aa391f2415ba1fcf7e9e812544f458f98775eea482aca849876cc1d"
+    },
+    {
+      "page": 565,
+      "cuz": 29,
+      "file": "sayfa_565.mp3",
+      "bytes": 691532,
+      "durationMs": 86390,
+      "sha256": "59bfd7adaa2202268162ed72f82cf0d97e3e122733ccb2bf69273b77733ef9a0"
+    },
+    {
+      "page": 566,
+      "cuz": 29,
+      "file": "sayfa_566.mp3",
+      "bytes": 761228,
+      "durationMs": 95115,
+      "sha256": "119c685e34a1ecb2cca93f1b789207506f015ecfbfc18b6abf352aae8eaee558"
+    },
+    {
+      "page": 567,
+      "cuz": 29,
+      "file": "sayfa_567.mp3",
+      "bytes": 656108,
+      "durationMs": 81975,
+      "sha256": "cdcfa8ca30c25861c49c45ee247f7e8282d8d0d9516b186cd68bb3df944f5c46"
+    },
+    {
+      "page": 568,
+      "cuz": 29,
+      "file": "sayfa_568.mp3",
+      "bytes": 699596,
+      "durationMs": 87395,
+      "sha256": "1d6ddbd68a9aeb85e6ac0f91b53ebeaba632d3d18e9a3a413a689ac3d687a9f1"
+    },
+    {
+      "page": 569,
+      "cuz": 29,
+      "file": "sayfa_569.mp3",
+      "bytes": 653516,
+      "durationMs": 81670,
+      "sha256": "55289e075d277f8722af95b3913c303bb6a0868976e33ce9e7cd6a2a63617bf2"
+    },
+    {
+      "page": 570,
+      "cuz": 29,
+      "file": "sayfa_570.mp3",
+      "bytes": 695276,
+      "durationMs": 86845,
+      "sha256": "72565f45fcc102f49d6174ee6a5a3984ea683f5f40c481d553f9d4098eb6ac1b"
+    },
+    {
+      "page": 571,
+      "cuz": 29,
+      "file": "sayfa_571.mp3",
+      "bytes": 663020,
+      "durationMs": 82845,
+      "sha256": "574907d21c72bbfbf89db200200698f9f3afa0731c606679cc767ef6937a6a1d"
+    },
+    {
+      "page": 572,
+      "cuz": 29,
+      "file": "sayfa_572.mp3",
+      "bytes": 670796,
+      "durationMs": 83810,
+      "sha256": "97311623f3bf41603484660ac03e3b9179e5aa5ef990c91e7d0ef4ad7e27d225"
+    },
+    {
+      "page": 573,
+      "cuz": 29,
+      "file": "sayfa_573.mp3",
+      "bytes": 634220,
+      "durationMs": 79225,
+      "sha256": "1b0b5acc7ce29a7a17889ea1bb4c2dc4732bfa6c9ac72948dc3bfdadfe35893f"
+    },
+    {
+      "page": 574,
+      "cuz": 29,
+      "file": "sayfa_574.mp3",
+      "bytes": 698444,
+      "durationMs": 87285,
+      "sha256": "db8c0cbfe822cb9f8f8ecfa3f2417508d58f7cf29ff7d774d6d25dac706eacff"
+    },
+    {
+      "page": 575,
+      "cuz": 29,
+      "file": "sayfa_575.mp3",
+      "bytes": 733580,
+      "durationMs": 91655,
+      "sha256": "9b9610f1c025f057c47aa2a80f18e008bdfb397712b9574503ba77689c65b59c"
+    },
+    {
+      "page": 576,
+      "cuz": 29,
+      "file": "sayfa_576.mp3",
+      "bytes": 613772,
+      "durationMs": 76660,
+      "sha256": "850159d7f82e47e140f191f16876f985bafd297464762758d737eec2aafdbd8c"
+    },
+    {
+      "page": 577,
+      "cuz": 29,
+      "file": "sayfa_577.mp3",
+      "bytes": 673964,
+      "durationMs": 84230,
+      "sha256": "c924cd8c4f949d9a269af6f97225d8fa9430011e60ad5b3410a54589cf35c307"
+    },
+    {
+      "page": 578,
+      "cuz": 29,
+      "file": "sayfa_578.mp3",
+      "bytes": 780236,
+      "durationMs": 97485,
+      "sha256": "5edc47f9e61fb829104b0e1ed617534b6b3ce1cb0c12351d4829fb366951fcd9"
+    },
+    {
+      "page": 579,
+      "cuz": 29,
+      "file": "sayfa_579.mp3",
+      "bytes": 570284,
+      "durationMs": 71240,
+      "sha256": "a1ca43f7a8cbc065c3b46628561ea543b486ddb2768d492dc4e4c04816f2e3ff"
+    },
+    {
+      "page": 580,
+      "cuz": 29,
+      "file": "sayfa_580.mp3",
+      "bytes": 634220,
+      "durationMs": 79188,
+      "sha256": "6fb26ffd49009176b80860dd4189fb7eb90ec2b7ab24821075b864974c6c0c15"
+    },
+    {
+      "page": 581,
+      "cuz": 30,
+      "file": "sayfa_581.mp3",
+      "bytes": 641996,
+      "durationMs": 80220,
+      "sha256": "3369a3e0dcb02929fb76abee3c301ede5898faa40d32b20ec0ec4b4986275de2"
+    },
+    {
+      "page": 582,
+      "cuz": 30,
+      "file": "sayfa_582.mp3",
+      "bytes": 552716,
+      "durationMs": 69020,
+      "sha256": "2d4e6b64c5870874bd9d59215a76b7e838914d13aaa0c716a8573bd7918c1d18"
+    },
+    {
+      "page": 583,
+      "cuz": 30,
+      "file": "sayfa_583.mp3",
+      "bytes": 555884,
+      "durationMs": 69470,
+      "sha256": "f41bff1624386f3f8bd556d538dd312a2a681ebed04fef3c11f77ccb7318f932"
+    },
+    {
+      "page": 584,
+      "cuz": 30,
+      "file": "sayfa_584.mp3",
+      "bytes": 462284,
+      "durationMs": 57750,
+      "sha256": "6dc41e4f1871973aa26800d127ef25787d591b84d05471de9e1d9dfce2a4c37e"
+    },
+    {
+      "page": 585,
+      "cuz": 30,
+      "file": "sayfa_585.mp3",
+      "bytes": 449900,
+      "durationMs": 56165,
+      "sha256": "d7f1a3263e98e331ab214b3d816bdb011512604833c2d5b1e60f9cfe2ab8d0e6"
+    },
+    {
+      "page": 586,
+      "cuz": 30,
+      "file": "sayfa_586.mp3",
+      "bytes": 508076,
+      "durationMs": 63470,
+      "sha256": "4a25ea8d0d32d32fc823ec253ca1802d3149da095e849610619e6d2b15a01fa4"
+    },
+    {
+      "page": 587,
+      "cuz": 30,
+      "file": "sayfa_587.mp3",
+      "bytes": 542636,
+      "durationMs": 67790,
+      "sha256": "1f10fd946d211400ece98e37d95dc9f579ce78acacf66511587cd95599d97101"
+    },
+    {
+      "page": 588,
+      "cuz": 30,
+      "file": "sayfa_588.mp3",
+      "bytes": 496844,
+      "durationMs": 62065,
+      "sha256": "6a7f27b000bdd13d63cc02fefba698623c1c66cd8c2a4b7464995c76f5a29ece"
+    },
+    {
+      "page": 589,
+      "cuz": 30,
+      "file": "sayfa_589.mp3",
+      "bytes": 715148,
+      "durationMs": 89355,
+      "sha256": "c1e88b1e5c511e6e43401375b580ae9f3c84fe92d3d551c57b74e999cce838cc"
+    },
+    {
+      "page": 590,
+      "cuz": 30,
+      "file": "sayfa_590.mp3",
+      "bytes": 559052,
+      "durationMs": 69840,
+      "sha256": "5f9814de1282683b680198007d181caf1f1f33b3bf5064d556bc251490501d3e"
+    },
+    {
+      "page": 591,
+      "cuz": 30,
+      "file": "sayfa_591.mp3",
+      "bytes": 592460,
+      "durationMs": 74025,
+      "sha256": "48ab48a0bff51389cbf67371a98394e27342b24d49851f88935078ce637bf97f"
+    },
+    {
+      "page": 592,
+      "cuz": 30,
+      "file": "sayfa_592.mp3",
+      "bytes": 557900,
+      "durationMs": 69700,
+      "sha256": "f0d48d758a7cbf12620e939c7e8564849a37b0bdb65ae1c72f0041b6aa6aa0ec"
+    },
+    {
+      "page": 593,
+      "cuz": 30,
+      "file": "sayfa_593.mp3",
+      "bytes": 650636,
+      "durationMs": 81300,
+      "sha256": "894ec778bf673cadc9406c5818874a3d64953ba59540f821473a39e5ff23b418"
+    },
+    {
+      "page": 594,
+      "cuz": 30,
+      "file": "sayfa_594.mp3",
+      "bytes": 591884,
+      "durationMs": 73920,
+      "sha256": "22562e27ae3bf0b087f993f0a57809b59617a67f37ced3ab9b4ef684916722fa"
+    },
+    {
+      "page": 595,
+      "cuz": 30,
+      "file": "sayfa_595.mp3",
+      "bytes": 445004,
+      "durationMs": 55585,
+      "sha256": "692f278e4645a9bd75d28a43a83f0c6e6b94417439cd24bf7889c8e869fe2e1d"
+    },
+    {
+      "page": 596,
+      "cuz": 30,
+      "file": "sayfa_596.mp3",
+      "bytes": 447884,
+      "durationMs": 55960,
+      "sha256": "719e13a01a5ba35587773ab3066b7594454ea043c99c5fc77cfdecd1292308b3"
+    },
+    {
+      "page": 597,
+      "cuz": 30,
+      "file": "sayfa_597.mp3",
+      "bytes": 440108,
+      "durationMs": 54955,
+      "sha256": "4cf2e9ce9a78912765ff04f2f18c8699b49e2dd1d5fcf0db2a141406c6ead804"
+    },
+    {
+      "page": 598,
+      "cuz": 30,
+      "file": "sayfa_598.mp3",
+      "bytes": 644300,
+      "durationMs": 80490,
+      "sha256": "7467f216b9f45b05e5d4be3ddce4efd7d7c6a56334bbf904d2e1b301dfe312be"
+    },
+    {
+      "page": 599,
+      "cuz": 30,
+      "file": "sayfa_599.mp3",
+      "bytes": 459404,
+      "durationMs": 57395,
+      "sha256": "130181f18304ab0533191726530cd6f96095b69fde4017d81a88eeca14798eae"
+    },
+    {
+      "page": 600,
+      "cuz": 30,
+      "file": "sayfa_600.mp3",
+      "bytes": 390572,
+      "durationMs": 48765,
+      "sha256": "1d2081af99271db654dc7ebb4151b566507ea70d91b762d5a64b6578d8694c31"
+    },
+    {
+      "page": 601,
+      "cuz": 30,
+      "file": "sayfa_601.mp3",
+      "bytes": 447020,
+      "durationMs": 55865,
+      "sha256": "a4e8cc3c9f2409e2e9654e472aa9a098c10db42ddd80021891adefe4135b1ff3"
+    },
+    {
+      "page": 602,
+      "cuz": 30,
+      "file": "sayfa_602.mp3",
+      "bytes": 345644,
+      "durationMs": 43135,
+      "sha256": "55beb29753c61d3a110d296fd86aff1f4e3eae516b615b92ab1ba06c799e91cd"
+    },
+    {
+      "page": 603,
+      "cuz": 30,
+      "file": "sayfa_603.mp3",
+      "bytes": 398348,
+      "durationMs": 49765,
+      "sha256": "9aef29ab773d896c34e99f36182e10e73d2677a4c4d27a1224d08c55819ed5a1"
+    },
+    {
+      "page": 604,
+      "cuz": 30,
+      "file": "sayfa_604.mp3",
+      "bytes": 1523564,
+      "durationMs": 190415,
+      "sha256": "48bde1e802afbb5c10f7bb493323899e9722f26a6192452cf684e5e362862147"
+    }
+  ],
+  "extra": {
+    "page": null,
+    "cuz": 30,
+    "file": "hatim-kapanisi.mp3",
+    "bytes": 2021804,
+    "durationMs": 252606,
+    "sha256": "a2e2b4bfdefd838675bb20010734d77f9107ca7f53d04abf85614edb4e7cb322"
+  }
+}
